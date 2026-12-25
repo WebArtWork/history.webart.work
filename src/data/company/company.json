@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "History",
+	"title": "History | Learn it, practise it, prove it",
+	"description": "30 History theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://history.webart.work",
+	"image": "https://history.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "History | Learn it, practise it, prove it",
+		"description": "30 History theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "History | Learn it, practise it, prove it",
+			"description": "30 History theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "History theories",
+			"description": "Explore all 30 History theories across 24 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short History theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full History theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "History practice",
+			"description": "History questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "History climb",
+			"description": "History questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "History World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How History handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the History learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for History.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your History profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/004-trypillia-culture": {
+			"title": "Trypillia culture",
+			"description": "The Trypillia culture was a community of early farmers and herders of the Copper Age who lived between the Carpathians and the Dnipro in the 5th to 3rd millennia BC. They grew whea",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/006-cimmerians-scythians-and-sarmatians": {
+			"title": "Cimmerians, Scythians and Sarmatians",
+			"description": "The steppes of southern Ukraine were ruled in turn by nomadic peoples: first the Cimmerians, then the Scythians, then the Sarmatians. They moved with their herds, fought on horseba",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/008-greek-city-states-of-the-northern-black-sea": {
+			"title": "Greek city-states of the northern Black Sea",
+			"description": "From the 7th century BC Greek settlers founded cities on the northern coast of the Black Sea and in Crimea. Each city with its farmland formed a small independent state, a polis. T",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/015-the-first-princes-of-kyiv": {
+			"title": "The first princes of Kyiv",
+			"description": "From the middle of the 9th century to 972 the princes of Kyiv built a large state, Rus-Ukraine. They united East Slavic tribal lands, collected tribute, defended trade routes and f",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/019-volodymyr-the-great-and-christianisation": {
+			"title": "Volodymyr the Great and Christianisation",
+			"description": "Volodymyr the Great ruled in Kyiv from 980 to 1015. He strengthened the state, built fortresses against the steppe nomads and in 988 made Christianity the state religion. One faith",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/021-yaroslav-the-wise": {
+			"title": "Yaroslav the Wise",
+			"description": "Yaroslav the Wise ruled in Kyiv from 1019 to 1054. He won the struggle for power among the sons of Volodymyr the Great, defeated the Pechenegs, and strengthened the state with laws",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/025-fragmentation-of-rus-and-volodymyr-monomakh": {
+			"title": "Fragmentation of Rus and Volodymyr Monomakh",
+			"description": "Fragmentation is a period when one state breaks into principalities that live more and more on their own. In Rus the princes fought for lands, so in 1097 the Liubech Congress decid",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/032-kingdom-of-rus-roman-and-danylo": {
+			"title": "Kingdom of Rus: Roman and Danylo",
+			"description": "In 1199 Prince Roman of Volhynia united the Volhynian and Halych lands into one principality. After his death in 1205 came long strife, and his son Danylo restored power only in 12",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/040-lands-under-lithuania-and-other-states-crimean-khanate": {
+			"title": "Lands under Lithuania and other states; Crimean Khanate",
+			"description": "In the fourteenth century Ukrainian lands were divided among neighboring states. Most of them became part of the Grand Duchy of Lithuania: for example, after the victory at Blue Wa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/049-unions-of-lublin-and-brest": {
+			"title": "Unions of Lublin and Brest",
+			"description": "The Union of Lublin of 1569 joined Poland and Lithuania into one state, the Polish-Lithuanian Commonwealth, and most Ukrainian lands passed under the Polish Crown. The Union of Bre",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/053-the-cossacks-the-sich-and-sahaidachny": {
+			"title": "The Cossacks, the Sich and Sahaidachny",
+			"description": "Cossacks were free armed people who settled on the steppe frontier of the Ukrainian lands from the late 15th century. Their military and political center beyond the Dnipro rapids w",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/062-the-liberation-war-1648-1653": {
+			"title": "The liberation war, 1648–1653",
+			"description": "In 1648 the Cossacks led by Bohdan Khmelnytsky began a war against the rule of the Polish-Lithuanian Commonwealth. It was joined by peasants, townspeople and part of the Orthodox c",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/066-pereiaslav-council-and-the-cossack-state": {
+			"title": "Pereiaslav Council and the Cossack state",
+			"description": "In January 1654 a council in Pereiaslav approved the Cossack state's passing under the protection of the Muscovite tsar. In March the terms were set out in a document known as the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/070-the-ruin": {
+			"title": "The Ruin",
+			"description": "The Ruin is the name of the time of civil strife and foreign intervention in the Cossack state after Bohdan Khmelnytsky's death in 1657. Hetmans and groups of officers relied on di",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/076-ivan-mazepa-and-pylyp-orlyks-constitution": {
+			"title": "Ivan Mazepa and Pylyp Orlyk's Constitution",
+			"description": "Ivan Mazepa was hetman from 1687 to 1709. He strengthened the power of the officers, supported culture and church building, and during the Great Northern War sided with the Swedish",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/085-the-end-of-the-hetmanate-and-the-sich": {
+			"title": "The end of the Hetmanate and the Sich",
+			"description": "In the second half of the 18th century the Russian Empire under Catherine II removed Ukrainian self-government step by step. In 1764 the office of hetman was abolished. In 1775 imp",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/093-shevchenko-and-the-cyril-and-methodius-brotherhood": {
+			"title": "Shevchenko and the Cyril and Methodius Brotherhood",
+			"description": "In the first half of the 19th century the national revival grew in Dnipro Ukraine. Taras Shevchenko, born a serf, published the collection «Kobzar» in 1840 and showed the power of ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/097-the-ruthenian-triad-and-the-revolution-of-1848": {
+			"title": "The Ruthenian Triad and the revolution of 1848",
+			"description": "In the 1830s three students from Lviv, Markiian Shashkevych, Ivan Vahylevych and Yakiv Holovatsky, formed the circle called the Ruthenian Triad. In 1837 they published the almanac ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/103-the-hromada-movement-and-imperial-bans": {
+			"title": "The hromada movement and imperial bans",
+			"description": "From the late 1850s Ukrainian intellectuals in the Russian Empire formed hromadas, circles that studied the life of the people, opened Sunday schools and published books in Ukraini",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/121-the-central-rada": {
+			"title": "The Central Rada",
+			"description": "The Central Rada arose in Kyiv in March 1917, after the fall of the tsar, and was headed by Mykhailo Hrushevsky. It grew from a center of the national movement into the parliament ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/127-hetmanate-directory-and-the-act-of-union": {
+			"title": "Hetmanate, Directory and the Act of Union",
+			"description": "In April 1918 Pavlo Skoropadsky overthrew the Central Rada with German support and set up the Ukrainian State. In December 1918 an uprising led by the Directory removed him and res",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/142-the-holodomor-genocide": {
+			"title": "The Holodomor genocide",
+			"description": "The Holodomor of 1932–1933 was a man-made famine that the Soviet leadership headed by Stalin organized in Ukraine. The state took away grain and often all other food, punished vill",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/144-the-great-terror-and-the-executed-renaissance": {
+			"title": "The Great Terror and the Executed Renaissance",
+			"description": "In the 1930s the Stalinist regime carried out mass repression: people were arrested on invented charges, sent to camps or shot. The peak, the Great Terror, came in 1937–1938. It st",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/149-ukraine-at-the-start-of-the-second-world-war": {
+			"title": "Ukraine at the start of the Second World War",
+			"description": "On August 23, 1939, Germany and the USSR signed the Molotov-Ribbentrop Pact with a secret protocol on dividing Eastern Europe. On September 1 Germany attacked Poland, and on Septem",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/153-occupation-resistance-and-liberation-1941-1945": {
+			"title": "Occupation, resistance and liberation, 1941–1945",
+			"description": "On June 22, 1941, Germany attacked the USSR, and by the summer of 1942 all of Ukraine was occupied. The Nazis set up a \"new order\": terror, plunder, forced labor and the Holocaust.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/173-the-sixtiers-and-the-dissident-movement": {
+			"title": "The Sixtiers and the dissident movement",
+			"description": "The Sixtiers were young writers, artists and critics who came forward during Khrushchev’s thaw, in the late 1950s and the 1960s. They defended the Ukrainian language and culture an",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/177-restoring-independence-1985-1991": {
+			"title": "Restoring independence, 1985–1991",
+			"description": "In 1985 Mikhail Gorbachev began perestroika, a reform of the Soviet system. Greater openness let people speak about the Chornobyl disaster and the crimes of the past. In Ukraine a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/183-building-the-independent-state-1991-2004": {
+			"title": "Building the independent state, 1991–2004",
+			"description": "After 1991 Ukraine had to build the institutions of its own state and move to a market economy. Leonid Kravchuk was President in 1991–1994, and Leonid Kuchma was elected in 1994 an",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/192-revolution-of-dignity-and-the-start-of-russian-aggression": {
+			"title": "Revolution of Dignity and the start of Russian aggression",
+			"description": "In November 2013 the government stopped preparing the Association Agreement with the European Union. People came out to the Maidan in Kyiv. After the violent dispersal of students ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/196-the-full-scale-invasion-and-ukraines-resistance-since-2022": {
+			"title": "The full-scale invasion and Ukraine's resistance since 2022",
+			"description": "On 24 February 2022 Russia began a full-scale invasion of Ukraine, continuing the war that started in 2014. The army, territorial defense, volunteers and ordinary people resisted t",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

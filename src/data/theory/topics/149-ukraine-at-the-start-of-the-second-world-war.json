@@ -1,0 +1,52 @@
+{
+	"n": 149,
+	"slug": "149-ukraine-at-the-start-of-the-second-world-war",
+	"title": {
+		"en": "Ukraine at the start of the Second World War",
+		"ua": "Україна на початку Другої світової війни, 1939–1941 рр."
+	},
+	"short": {
+		"en": "On August 23, 1939, Germany and the USSR signed the Molotov-Ribbentrop Pact with a secret protocol on dividing Eastern Europe. On September 1 Germany attacked Poland, and on September 17 the Red Army entered Poland’s eastern lands. Western Ukraine was joined to the Ukrainian SSR, and in 1940 Northern Bukovina and southern Bessarabia too. The new authorities began Sovietization, for example taking land from landowners, and carried out arrests and deportations.",
+		"ua": "23 серпня 1939 року Німеччина та СРСР підписали пакт Молотова-Ріббентропа з таємним протоколом про поділ Східної Європи. 1 вересня Німеччина напала на Польщу, а 17 вересня Червона армія вступила на її східні землі. Західну Україну приєднали до УРСР, а 1940 року також Північну Буковину та південь Бессарабії. Нова влада почала радянізацію, наприклад забирала землю в поміщиків, і проводила арешти та депортації."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Before the war Ukrainian lands were divided among the USSR, Poland, Romania and Czechoslovakia. In March 1939 Carpatho-Ukraine proclaimed independence in Khust, with Avhustyn Voloshyn as president, but Hungary occupied it despite the resistance of the Carpathian Sich. Germany sought to remake Europe by force, and Britain and France had long made concessions to it. Stalin chose an agreement with Hitler, which gave the USSR a chance to widen its borders.",
+			"rules": "The pact of August 23, 1939, was formally a non-aggression treaty, but its secret protocol divided spheres of influence. It let both states seize lands of their neighbors. After the German attack on Poland the Soviet troops entered from the east on September 17, saying they were protecting Ukrainians and Belarusians. A German-Soviet treaty of friendship and border followed on September 28. Annexation gathered most Ukrainian lands in one republic, but it happened by force and without free choice. Some people at first hoped for a better life, in particular an end to the oppression of Ukrainians in Poland, but arrests and deportations quickly changed these moods.",
+			"method": "Secret protocol: a hidden addition to the pact. People’s Assembly of Western Ukraine: met in Lviv in late October 1939, elected under the control of the new authorities, and asked to join the Ukrainian SSR; in November the supreme councils of the USSR and the Ukrainian SSR approved this. June 1940: the USSR demanded and received Northern Bukovina and Bessarabia from Romania. In August Northern Bukovina and parts of Bessarabia became part of the Ukrainian SSR, the rest of Bessarabia formed the basis of the Moldavian SSR. Sovietization: introducing the Soviet order, with nationalization of banks and enterprises, redistribution of land, the start of collectivization, one-party rule. Schools got Ukrainian as the language of teaching in many places, and Lviv University was named after Ivan Franko. Parties and Prosvita societies were closed. Deportation: forced resettlement of people, carried out in several waves in 1940–1941. The repression struck Polish officials and settlers as well as Ukrainian public and political figures and many ordinary families.",
+			"example": "Keep the chain: pact, attack on Poland, entry of the Red Army, People’s Assembly, annexation, then 1940. For each territory note from which state it was taken: Eastern Galicia and Western Volhynia from Poland, Northern Bukovina and southern Bessarabia from Romania. For consequences, give both sides: unification of lands and repression.",
+			"mistakes": "Which territory became part of the Ukrainian SSR in 1940: A) Eastern Galicia; B) Northern Bukovina; C) Transcarpathia? Step 1: Eastern Galicia was taken from Poland in 1939. Step 2: Transcarpathia was held by Hungary then and joined only after the war. Step 3: Northern Bukovina was taken from Romania in June 1940. Answer: B. Try it: from which state was Western Volhynia taken? (Answer: from Poland.)",
+			"practice": "For Ukraine the war began in 1939, not only in June 1941: Ukrainians served in the Polish army, and fighting and air raids touched Ukrainian lands. Common mistakes: thinking that the pact was only about peace and forgetting the secret protocol; saying that Transcarpathia joined the Ukrainian SSR in 1939; calling the annexation a free and fair vote.",
+			"related": "Occupation, resistance and liberation, 1941–1945 (#153); The Great Terror and the Executed Renaissance (#144)"
+		},
+		"ua": {
+			"idea": "Перед війною українські землі були поділені між СРСР, Польщею, Румунією та Чехословаччиною. У березні 1939 року Карпатська Україна проголосила незалежність у Хусті, президентом став Августин Волошин, але Угорщина окупувала її попри опір Карпатської Січі. Німеччина прагнула силою перекроїти Європу, а Велика Британія та Франція довго йшли їй на поступки. Сталін обрав угоду з Гітлером, яка давала СРСР змогу розширити кордони.",
+			"rules": "Пакт від 23 серпня 1939 року формально був договором про ненапад, але таємний протокол поділяв сфери впливу. Він дозволяв обом державам захоплювати землі сусідів. Після нападу Німеччини на Польщу радянські війська 17 вересня увійшли зі сходу, заявляючи, що захищають українців і білорусів. 28 вересня СРСР і Німеччина уклали договір про дружбу та кордон. Приєднання об’єднало більшість українських земель в одній республіці, але відбулося силою і без вільного вибору. Частина людей спершу сподівалася на краще життя, зокрема на кінець утисків українців у Польщі, але арешти та депортації швидко змінили ці настрої.",
+			"method": "Таємний протокол: прихований додаток до пакту. Народні Збори Західної України: зібралися у Львові наприкінці жовтня 1939 року, були обрані під контролем нової влади й попросили про приєднання до УРСР; у листопаді це затвердили Верховні Ради СРСР та УРСР. Червень 1940 року: СРСР зажадав і отримав від Румунії Північну Буковину та Бессарабію. У серпні Північна Буковина й частини Бессарабії увійшли до УРСР, а решта Бессарабії стала основою Молдавської РСР. Радянізація: запровадження радянських порядків: націоналізація банків і підприємств, перерозподіл землі, початок колективізації, однопартійна влада. Багато шкіл перевели на українську мову навчання, а Львівському університету дали ім’я Івана Франка. Партії та товариства «Просвіта» закрили. Депортація: примусове переселення людей, яке у 1940–1941 роках проводили кількома хвилями. Репресії торкнулися польських чиновників і поселенців, українських громадських і політичних діячів та багатьох звичайних родин.",
+			"example": "Тримайте ланцюжок: пакт, напад на Польщу, вступ Червоної армії, Народні Збори, приєднання, потім 1940 рік. Для кожної території пам’ятайте, в якої держави її забрали: Східну Галичину та Західну Волинь у Польщі, Північну Буковину та південь Бессарабії в Румунії. Описуючи наслідки, назвіть обидва боки: об’єднання земель і репресії.",
+			"mistakes": "Яка територія увійшла до УРСР 1940 року: А) Східна Галичина; Б) Північна Буковина; В) Закарпаття? Крок 1: Східну Галичину забрали в Польщі 1939 року. Крок 2: Закарпаття тоді утримувала Угорщина, до УРСР воно увійшло лише після війни. Крок 3: Північну Буковину забрали в Румунії в червні 1940 року. Відповідь: Б. Спробуйте самі: у якої держави забрали Західну Волинь? (Відповідь: у Польщі.)",
+			"practice": "Для України війна почалася 1939 року, а не лише в червні 1941-го: українці служили в польському війську, а бої та бомбардування зачепили українські землі. Типові помилки: вважати пакт лише угодою про мир і забувати про таємний протокол; казати, що Закарпаття увійшло до УРСР 1939 року; називати приєднання вільним і чесним голосуванням.",
+			"related": "Україна під нацистською окупацією та визволення, 1941–1945 рр. (#153); Великий терор і Розстріляне відродження (#144)"
+		}
+	}
+}

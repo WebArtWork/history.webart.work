@@ -1,0 +1,52 @@
+{
+	"n": 66,
+	"slug": "066-pereiaslav-council-and-the-cossack-state",
+	"title": {
+		"en": "Pereiaslav Council and the Cossack state",
+		"ua": "Переяславська рада та козацька держава Богдана Хмельницького"
+	},
+	"short": {
+		"en": "In January 1654 a council in Pereiaslav approved the Cossack state's passing under the protection of the Muscovite tsar. In March the terms were set out in a document known as the March Articles. The Cossack state, the Zaporozhian Host, had its own hetman, army, administration and courts. For example, the register was set at 60,000 Cossacks, and the hetman was elected by the Cossacks. Historians judge the nature of the agreement differently.",
+		"ua": "У січні 1654 року рада в Переяславі схвалила перехід козацької держави під протекцію московського царя. У березні умови виклали в документі, відомому як «Березневі статті». Козацька держава, Військо Запорозьке, мала власного гетьмана, армію, управління та суди. Наприклад, реєстр визначили у 60 тисяч козаків, а гетьмана обирали самі козаки. Історики по-різному оцінюють характер цієї угоди."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "By 1653 the war with the Polish-Lithuanian Commonwealth had exhausted the Ukrainian lands, and the Crimean khan proved an unreliable ally. Khmelnytsky sought a strong partner and asked the Muscovite tsar for help several times. The Muscovite government hesitated for a long time, because this step meant war with the Commonwealth. In the autumn of 1653 the Zemsky Sobor in Moscow decided to take the Zaporozhian Host under the tsar's protection and to start a war against the Commonwealth. A Muscovite embassy headed by the boyar Vasily Buturlin went to Ukraine.",
+			"rules": "At the Pereiaslav Council in January 1654 the Cossacks agreed to pass under the tsar's protection. In Pereiaslav the envoys refused to swear on behalf of the tsar that he would respect Cossack rights, and this caused a dispute. Not everyone took the oath: Colonel Ivan Bohun was among those who did not. The terms were later agreed in the March Articles of 1654. The Cossack state kept its own government and elected hetman, but accepted limits on its foreign policy. Historians call these relations a military alliance, a protectorate, a union or a form of autonomy, and they judge the agreement differently. Its main practical result was that Muscovy entered the war against the Commonwealth.",
+			"method": "March Articles: the terms of 1654. Register: 60,000 Cossacks. The hetman was elected by the Cossacks, who informed the tsar. The hetman could receive foreign envoys, but relations with Poland and the Ottoman Empire required the tsar's permission. Zaporozhian Host: the official name of the state, often called the Hetmanate. Capital: Chyhyryn. Regiments and hundreds (sotni): the military and administrative units, led by colonels and sotnyks. General officers: the quartermaster, judge, scribe, osavuls, standard bearer and horsetail bearer. General military council: the general gathering of Cossacks for the most important matters, although under Khmelnytsky the council of officers carried more weight. Cossack courts worked at different levels. Khmelnytsky died in 1657.",
+			"example": "For questions about the state, find the level of power: hetman and general officers for the whole state, colonels for a regiment, sotnyks for a hundred. For questions about 1654, keep the order: decision in Moscow, council in Pereiaslav, March Articles. For later events, remember that the Vilnius truce of 1656 between Muscovy and the Commonwealth was made without the Cossacks' consent, and Khmelnytsky turned to Sweden and Transylvania. To compare the position of the state, make two columns: what it kept (hetman, army, courts, regimental system) and what was limited (foreign relations).",
+			"mistakes": "Task: put in order: March Articles, Vilnius truce, Pereiaslav Council. Solution: the council met in January 1654. The terms were agreed in March of the same year. The truce between Muscovy and the Commonwealth came in 1656. So the order is council, articles, truce. Try it: what was the register under the March Articles? (Answer: 60,000.)",
+			"practice": "The original documents of the agreement are not all preserved, so some details are known from copies. Do not treat the Pereiaslav Council and the March Articles as one event: the council gave consent, the articles set the terms. Common mistakes: thinking that the hetman was appointed by the tsar in 1654; believing that the Cossack state lost its own army and administration at once; confusing the Pereiaslav Council of 1654 with the Pereiaslav Articles of 1659, which were a different document with stricter limits. After Khmelnytsky's death new articles were concluded with new hetmans, and the rights of the state gradually narrowed.",
+			"related": "The liberation war, 1648–1653 (#62); The Ruin (#70); The end of the Hetmanate and the Sich (#85)"
+		},
+		"ua": {
+			"idea": "До 1653 року війна з Річчю Посполитою виснажила українські землі, а кримський хан виявився ненадійним союзником. Хмельницький шукав сильного партнера й кілька разів просив допомоги в московського царя. Московський уряд довго вагався, бо такий крок означав війну з Річчю Посполитою. Восени 1653 року Земський собор у Москві вирішив прийняти Військо Запорозьке під царську протекцію та розпочати війну проти Речі Посполитої. До України вирушило московське посольство на чолі з боярином Василем Бутурліним.",
+			"rules": "На Переяславській раді в січні 1654 року козаки погодилися перейти під царську протекцію. У Переяславі посли відмовилися присягнути від імені царя, що той дотримуватиметься козацьких прав, і це викликало суперечку. Не всі склали присягу: серед тих, хто цього не зробив, був полковник Іван Богун. Пізніше умови узгодили в «Березневих статтях» 1654 року. Козацька держава зберегла власне управління та виборного гетьмана, але погодилася на обмеження зовнішньої політики. Історики називають ці відносини військовим союзом, протекторатом, унією або формою автономії й по-різному оцінюють угоду. Головним практичним наслідком став вступ Московії у війну проти Речі Посполитої.",
+			"method": "«Березневі статті»: умови 1654 року. Реєстр: 60 тисяч козаків. Гетьмана обирали козаки, повідомляючи про це царя. Гетьман міг приймати іноземних послів, але зносини з Польщею та Османською імперією вимагали царського дозволу. Військо Запорозьке: офіційна назва держави, яку часто називають Гетьманщиною. Столиця: Чигирин. Полки та сотні: військово-адміністративні одиниці на чолі з полковниками й сотниками. Генеральна старшина: обозний, суддя, писар, осавули, хорунжий і бунчужний. Генеральна військова рада: загальні збори козаків для найважливіших справ, але за Хмельницького більшу вагу мала рада старшини. Козацькі суди діяли на різних рівнях. Хмельницький помер 1657 року.",
+			"example": "У питаннях про державу визначайте рівень влади: гетьман і генеральна старшина для всієї держави, полковники для полку, сотники для сотні. У питаннях про 1654 рік тримайте порядок: рішення в Москві, рада в Переяславі, «Березневі статті». Щодо пізніших подій пам’ятайте, що Віленське перемир’я 1656 року між Московією та Річчю Посполитою уклали без згоди козаків, і Хмельницький зблизився зі Швецією та Трансильванією. Щоб порівняти становище держави, складіть дві колонки: що вона зберегла (гетьмана, військо, суд, полковий устрій) і що обмежила (зовнішні зносини).",
+			"mistakes": "Завдання: розташуйте в хронологічній послідовності «Березневі статті», Віленське перемир’я, Переяславську раду. Розв’язання: рада зібралася в січні 1654 року. Умови узгодили в березні того самого року. Перемир’я між Московією та Річчю Посполитою уклали 1656 року. Отже, порядок: рада, статті, перемир’я. Спробуйте самі: яким був реєстр за «Березневими статтями»? (Відповідь: 60 тисяч.)",
+			"practice": "Не всі оригінали документів угоди збереглися, тому частину подробиць знають із копій. Не вважайте Переяславську раду та «Березневі статті» однією подією: рада дала згоду, а статті визначили умови. Типові помилки: думати, що 1654 року гетьмана призначав цар; вважати, що козацька держава відразу втратила власне військо й управління; плутати Переяславську раду 1654 року з Переяславськими статтями 1659 року, які були іншим документом із суворішими обмеженнями. Після смерті Хмельницького з новими гетьманами укладали нові статті, і права держави поступово звужувалися.",
+			"related": "Початок Національно-визвольної війни, 1648–1653 рр. (#62); Руїна (#70); Ліквідація Гетьманщини та Запорозької Січі (#85)"
+		}
+	}
+}

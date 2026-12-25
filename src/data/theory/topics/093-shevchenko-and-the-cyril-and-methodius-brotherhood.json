@@ -1,0 +1,52 @@
+{
+	"n": 93,
+	"slug": "093-shevchenko-and-the-cyril-and-methodius-brotherhood",
+	"title": {
+		"en": "Shevchenko and the Cyril and Methodius Brotherhood",
+		"ua": "Тарас Шевченко та Кирило-Мефодіївське братство"
+	},
+	"short": {
+		"en": "In the first half of the 19th century the national revival grew in Dnipro Ukraine. Taras Shevchenko, born a serf, published the collection «Kobzar» in 1840 and showed the power of the Ukrainian language. In Kyiv the secret Cyril and Methodius Brotherhood arose around 1845–1846. Its members wanted to end serfdom and unite the Slavic peoples in a federation of equals. In 1847 the authorities crushed the brotherhood, and Shevchenko was sent to serve as a soldier.",
+		"ua": "У першій половині XIX століття в Наддніпрянщині міцніло національне відродження. Тарас Шевченко, народжений кріпаком, видав 1840 року збірку «Кобзар» і показав силу української мови. У Києві близько 1845–1846 років виникло таємне Кирило-Мефодіївське братство. Його учасники прагнули скасувати кріпацтво та об’єднати слов’янські народи в рівноправну федерацію. 1847 року влада розгромила братство, а Шевченка віддали в солдати."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "After the end of the Hetmanate, Dnipro Ukraine was part of the Russian Empire, and most Ukrainians were serfs. Scholars and writers studied folk songs, history and language. Ivan Kotliarevsky had already published «Eneida» in the living language. The question was whether Ukrainians were a separate people with a right to their own culture and a better life. Kharkiv University (1805) and Kyiv University (1834) became centers of education and of scholarly interest in Ukraine.",
+			"rules": "Shevchenko gave the revival a voice, and the brotherhood gave it a political program. «Kobzar» showed that serious poetry could be written in Ukrainian and spoke of the fate of the people and its past. The brothers joined national, social and Christian ideas: freedom for every person, equality, and freedom for every Slavic people. The name of the brotherhood honors Saints Cyril and Methodius, the creators of Slavic writing. The brothers believed that change should come above all through education and personal moral example.",
+			"method": "Taras Shevchenko (1814–1861) was bought out of serfdom in 1838: the money came from a lottery of a portrait of the poet Zhukovsky painted by Karl Briullov. He studied at the Saint Petersburg Academy of Arts. «Kobzar» appeared in 1840, the poem «Haidamaky» in 1841. The brotherhood was founded in Kyiv at the end of 1845 or the beginning of 1846. Founders: Mykola Kostomarov, Vasyl Bilozersky, Mykola Hulak. Panteleimon Kulish was close to it; Shevchenko joined in 1846. Program documents: the «Book of the Genesis of the Ukrainian People» by Kostomarov and the Statute. Goals: abolition of serfdom and class privileges, education of the people, freedom of faith, a federation of Slavic republics with Kyiv as its center. A student, Oleksii Petrov, reported on the society, and in spring 1847 its members were arrested. Shevchenko was born on March 9, 1814, in the village of Moryntsi in the Cherkasy region. In 1843–1845 he wrote the works of the manuscript collection «Try lita» (Three Years), among them «Son» (The Dream), «Kavkaz» (The Caucasus) and «Zapovit» (Testament). These works sharply condemned serfdom and autocracy.",
+			"example": "In tasks, link each person with a work or a fate. Kostomarov: the «Book of the Genesis». Shevchenko: «Kobzar», soldier's service with a ban on writing and drawing. Hulak: the Shlisselburg Fortress. Kulish: exile to Tula. To tell the program apart from other programs, look for the words federation, Slavic peoples, Christian values and abolition of serfdom. When you explain causes, name serfdom and the lack of statehood; for results, name the arrests and tighter control, but also ideas that later generations took up.",
+			"mistakes": "Which idea belonged to the program of the brotherhood: (A) keeping serfdom, (B) a federation of Slavic peoples, (C) a single Russian state without national differences, (D) the return of the office of hetman by imperial grace? Solution: the brothers wanted equality and freedom of the Slavic peoples, so A, C and D do not fit. Answer: B. Try it: in which year did the first «Kobzar» appear? (Answer: 1840.)",
+			"practice": "The brothers did not all think alike: Kostomarov and Kulish preferred slow change through education, while Shevchenko and Hulak were more radical. The brotherhood was not a political party and did not stage an uprising. It was small and existed only until 1847. Do not confuse the date of the «Kobzar» (1840) with the date of the arrests (1847). Shevchenko returned from exile only after the death of Nicholas I, in 1857. Kostomarov spent a year in the Peter and Paul Fortress and then lived in exile in Saratov. The punishments differed, so do not say that all members became soldiers.",
+			"related": "The end of the Hetmanate and the Sich (#85); The Ruthenian Triad and the revolution of 1848 (#97); The hromada movement and imperial bans (#103)"
+		},
+		"ua": {
+			"idea": "Після ліквідації Гетьманщини Наддніпрянщина входила до Російської імперії, а більшість українців були кріпаками. Учені й письменники вивчали народні пісні, історію та мову. Іван Котляревський уже видав «Енеїду» живою народною мовою. Постало питання: чи є українці окремим народом із правом на власну культуру та краще життя. Осередками освіти й наукового інтересу до України стали Харківський (1805) та Київський (1834) університети.",
+			"rules": "Шевченко дав відродженню голос, а братство дало йому політичну програму. «Кобзар» показав, що серйозну поезію можна творити українською, і говорив про долю народу та його минуле. Братчики поєднали національні, соціальні та християнські ідеї: свободу для кожної людини, рівність і свободу для кожного слов’янського народу. Назва братства вшановує святих Кирила та Мефодія, творців слов’янської писемності. Братчики вважали, що до змін треба йти насамперед через поширення освіти й власний моральний приклад.",
+			"method": "Тараса Шевченка (1814–1861) викупили з кріпацтва 1838 року: гроші зібрали лотереєю, на якій розіграли портрет поета Жуковського роботи Карла Брюллова. Шевченко навчався в Петербурзькій академії мистецтв. «Кобзар» вийшов 1840 року, поема «Гайдамаки» 1841 року. Братство заснували в Києві наприкінці 1845 або на початку 1846 року. Засновники: Микола Костомаров, Василь Білозерський, Микола Гулак. Близьким до нього був Пантелеймон Куліш; Шевченко приєднався 1846 року. Програмні документи: «Книга буття українського народу» Костомарова та Статут. Мета: скасування кріпацтва та станових привілеїв, освіта народу, свобода віросповідання, федерація слов’янських республік із центром у Києві. Про товариство доніс студент Олексій Петров, і навесні 1847 року братчиків заарештували. Шевченко народився 9 березня 1814 року в селі Моринці на Черкащині. У 1843–1845 роках поет створив твори, що склали рукописну збірку «Три літа», серед них «Сон», «Кавказ» і «Заповіт». Ці твори гостро засуджували кріпацтво та самодержавство.",
+			"example": "У завданнях пов’язуйте кожну особу з твором або долею. Костомаров: «Книга буття». Шевченко: «Кобзар», солдатчина із забороною писати й малювати. Гулак: Шліссельбурзька фортеця. Куліш: заслання до Тули. Щоб відрізнити програму братства від інших, шукайте слова «федерація», «слов’янські народи», «християнські цінності» та «скасування кріпацтва». Відповідаючи про причини, назвіть кріпацтво та бездержавність; про наслідки: арешти й посилений нагляд, але також ідеї, які підхопили наступні покоління.",
+			"mistakes": "Яка ідея належала до програми братства: (А) збереження кріпацтва, (Б) федерація слов’янських народів, (В) єдина російська держава без національних відмінностей, (Г) повернення гетьманства з ласки імператора? Розв’язання: братчики прагнули рівності та свободи слов’янських народів, тому А, В і Г не підходять. Відповідь: Б. Спробуйте самі: у якому році вийшов перший «Кобзар»? (Відповідь: 1840.)",
+			"practice": "Братчики думали по-різному: Костомаров і Куліш віддавали перевагу поступовим змінам через освіту, а Шевченко й Гулак були радикальнішими. Братство не було політичною партією й не піднімало повстання. Воно було нечисленним і проіснувало лише до 1847 року. Не плутайте дату «Кобзаря» (1840) з датою арештів (1847). Шевченко повернувся із заслання лише після смерті Миколи I, у 1857 році. Костомаров провів рік у Петропавлівській фортеці, а потім відбував заслання в Саратові. Покарання братчиків були різними, тому не приписуйте всім солдатчину.",
+			"related": "Ліквідація Гетьманщини та Запорозької Січі (#85); «Руська трійця» та революція 1848–1849 рр. (#97); Громадівський рух і політика Російської імперії (#103)"
+		}
+	}
+}

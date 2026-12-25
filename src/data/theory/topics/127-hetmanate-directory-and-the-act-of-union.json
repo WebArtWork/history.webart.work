@@ -1,0 +1,52 @@
+{
+	"n": 127,
+	"slug": "127-hetmanate-directory-and-the-act-of-union",
+	"title": {
+		"en": "Hetmanate, Directory and the Act of Union",
+		"ua": "Гетьманат, Директорія та Акт Злуки"
+	},
+	"short": {
+		"en": "In April 1918 Pavlo Skoropadsky overthrew the Central Rada with German support and set up the Ukrainian State. In December 1918 an uprising led by the Directory removed him and restored the Ukrainian People’s Republic (UNR). Meanwhile the Western Ukrainian People’s Republic (ZUNR) arose in Galicia. On January 22, 1919, the Act of Union (Act Zluky) was proclaimed in Kyiv: the two republics declared one Ukraine. War with several opponents prevented them from keeping the state.",
+		"ua": "У квітні 1918 року Павло Скоропадський за підтримки німців усунув Центральну Раду й створив Українську Державу. У грудні 1918 року повстання на чолі з Директорією позбавило його влади та відновило Українську Народну Республіку (УНР). Тим часом у Галичині постала Західноукраїнська Народна Республіка (ЗУНР). 22 січня 1919 року в Києві проголосили Акт Злуки: обидві республіки заявили про єдину Україну. Війна з кількома противниками не дала змоги зберегти державу."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In February 1918 the UNR signed the Treaty of Brest with Germany and its allies, and German and Austro-Hungarian troops drove the Bolsheviks out of Ukraine. The allies expected large food supplies. The Central Rada could not ensure them, and many landowners and officers disliked its socialist policy. In the autumn of 1918 Austria-Hungary collapsed and Germany lost the First World War. This changed the situation both in Kyiv and in Lviv.",
+			"rules": "On April 29, 1918, a congress of grain growers in Kyiv proclaimed General Pavlo Skoropadsky hetman. His state, the Ukrainian State, had strong one-man rule. It created a working administration, money and diplomatic ties, and did much for culture. But it returned land to landowners, banned strikes and relied on foreign troops, so peasants and workers rose against it. On November 14 the hetman announced a course toward federation with a future non-Bolshevik Russia. The opposition then started an uprising headed by the Directory, a body of five members. On December 14, 1918, Skoropadsky gave up power, and the Directory restored the UNR.",
+			"method": "Hetmanate of 1918: the Ukrainian State from April to December. Under the hetman the Ukrainian Academy of Sciences was founded (first president Volodymyr Vernadsky) and a Ukrainian university opened in Kamianets-Podilskyi. Directory: head Volodymyr Vynnychenko, army chief Symon Petliura, who later headed it. November Uprising (Lystopadovyi chyn): on November 1, 1918, Ukrainian soldiers took control of Lviv. ZUNR: its name was adopted on November 13; the leader of the Ukrainian National Rada was Yevhen Petrushevych; its army was the Ukrainian Galician Army. Polish-Ukrainian war: Poland also claimed Eastern Galicia, and in late November the Ukrainians left Lviv. Preliminary agreement on union: December 1, 1918, in Fastiv. On January 3, 1919, the National Rada approved the union in Stanislaviv. On January 22 it was solemnly proclaimed on Sofia Square in Kyiv. ZUNR became the Western Region of the UNR. Today January 22 is the Day of Unity of Ukraine.",
+			"example": "Sort every fact into one of three blocks: Hetmanate (Skoropadsky, April to December 1918), Directory (from the end of 1918), ZUNR (Galicia, from November 1918). Then check the date and the leader. For a chronology task keep this chain: coup of the hetman, November Uprising in Lviv, creation of the Directory, fall of the hetman, Act of Union. For cause and result tasks say who acted and why.",
+			"mistakes": "Put in order: A) proclamation of the Act of Union in Kyiv; B) Skoropadsky comes to power; C) Ukrainians take control of Lviv; D) Skoropadsky gives up power. Step 1: the hetman came to power in spring 1918, so B is first. Step 2: Lviv was taken on November 1, 1918: C. Step 3: the hetman resigned on December 14: D. Step 4: the Act of Union dates to January 22, 1919: A. Answer: B, C, D, A. Try it: which came first, the agreement in Fastiv or the proclamation on Sofia Square? (Answer: the agreement in Fastiv, on December 1, 1918.)",
+			"practice": "The union did not fully merge the two states: the western region kept its own army and administration. The Directory fought the Bolsheviks and the White Army of Denikin, while the Galicians fought Poland. Lack of unity among leaders, shortage of weapons and weak support from the Entente led to defeat: in 1919 to 1921 Ukrainian lands were divided among other states. Common mistakes: confusing the Central Rada with the Directory; thinking the Act of Union was proclaimed in Lviv; calling the hetman the head of ZUNR.",
+			"related": "The Central Rada (#121); Restoring independence, 1985–1991 (#177)"
+		},
+		"ua": {
+			"idea": "У лютому 1918 року УНР підписала Берестейський мир з Німеччиною та її союзниками, і німецькі й австро-угорські війська витіснили більшовиків з України. Союзники чекали великих поставок продовольства. Центральна Рада не могла їх забезпечити, а багатьом землевласникам і офіцерам не подобалася її соціалістична політика. Восени 1918 року розпалася Австро-Угорщина, а Німеччина програла Першу світову війну. Це змінило становище і в Києві, і у Львові.",
+			"rules": "29 квітня 1918 року з’їзд хліборобів у Києві проголосив генерала Павла Скоропадського гетьманом. Його держава, Українська Держава, мала сильну одноосібну владу. Вона налагодила управління, грошовий обіг і дипломатичні зв’язки та багато зробила для культури. Але вона повертала землю поміщикам, заборонила страйки й спиралася на чужі війська, тому селяни та робітники повставали. 14 листопада гетьман оголосив курс на федерацію з майбутньою небільшовицькою Росією. Тоді опозиція розпочала повстання на чолі з Директорією, органом із п’яти осіб. 14 грудня 1918 року Скоропадський зрікся влади, і Директорія відновила УНР.",
+			"method": "Гетьманат 1918 року: Українська Держава з квітня до грудня. За гетьмана заснували Українську академію наук (перший президент Володимир Вернадський) і відкрили український університет у Кам’янці-Подільському. Директорія: голова Володимир Винниченко, головний отаман війська Симон Петлюра, який згодом її очолив. Листопадовий чин: 1 листопада 1918 року українські військові взяли владу у Львові. ЗУНР: цю назву ухвалили 13 листопада; Українську Національну Раду очолював Євген Петрушевич; її військом була Українська Галицька армія (УГА). Польсько-українська війна: Польща також претендувала на Східну Галичину, і наприкінці листопада українці залишили Львів. Передвступний договір про злуку: 1 грудня 1918 року у Фастові. 3 січня 1919 року Національна Рада ухвалила злуку в Станіславові. 22 січня її урочисто проголосили на Софійській площі в Києві. ЗУНР стала Західною областю УНР (ЗОУНР). Тепер 22 січня відзначають День Соборності України.",
+			"example": "Кожен факт віднесіть до одного з трьох блоків: Гетьманат (Скоропадський, квітень–грудень 1918 року), Директорія (з кінця 1918 року), ЗУНР (Галичина, з листопада 1918 року). Потім перевірте дату й діяча. Для завдань на хронологію тримайте ланцюжок: переворот гетьмана, Листопадовий чин у Львові, створення Директорії, падіння гетьмана, Акт Злуки. У завданнях про причини й наслідки кажіть, хто діяв і чому.",
+			"mistakes": "Розташуйте за порядком: А) проголошення Акта Злуки в Києві; Б) прихід Скоропадського до влади; В) українці беруть владу у Львові; Г) Скоропадський зрікається влади. Крок 1: гетьман прийшов до влади навесні 1918 року, отже Б перше. Крок 2: у Львові владу взяли 1 листопада 1918 року: В. Крок 3: гетьман зрікся 14 грудня: Г. Крок 4: Акт Злуки проголошено 22 січня 1919 року: А. Відповідь: Б, В, Г, А. Спробуйте самі: що було раніше, договір у Фастові чи проголошення на Софійській площі? (Відповідь: договір у Фастові, 1 грудня 1918 року.)",
+			"practice": "Злука не об’єднала дві держави повністю: західна область зберегла власне військо та управління. Директорія воювала з більшовиками й білою армією Денікіна, а галичани з Польщею. Брак єдності серед провідників, нестача зброї та слабка підтримка Антанти привели до поразки: у 1919–1921 роках українські землі поділили інші держави. Типові помилки: плутати Центральну Раду з Директорією; вважати, що Акт Злуки проголосили у Львові; називати гетьмана головою ЗУНР.",
+			"related": "Українська Центральна Рада (#121); Відновлення незалежності України, 1985–1991 рр. (#177)"
+		}
+	}
+}

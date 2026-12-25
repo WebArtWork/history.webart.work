@@ -1,0 +1,52 @@
+{
+	"n": 32,
+	"slug": "032-kingdom-of-rus-roman-and-danylo",
+	"title": {
+		"en": "Kingdom of Rus: Roman and Danylo",
+		"ua": "Королівство Руське: Роман Мстиславич і Данило Романович"
+	},
+	"short": {
+		"en": "In 1199 Prince Roman of Volhynia united the Volhynian and Halych lands into one principality. After his death in 1205 came long strife, and his son Danylo restored power only in 1238. Danylo had to face the Mongol invasion and recognize dependence on the Golden Horde, but he looked for allies in Europe. In 1253, for example, he accepted a royal crown from the Pope's envoy in Dorohochyn.",
+		"ua": "У 1199 році волинський князь Роман Мстиславич об’єднав Волинську та Галицьку землі в одне князівство. Після його загибелі 1205 року почалися тривалі усобиці, а син Данило відновив владу лише 1238 року. Данило пережив монгольську навалу й мусив визнати залежність від Золотої Орди, проте шукав союзників у Європі. Наприклад, 1253 року в Дорогочині він прийняв королівську корону від посла Папи Римського."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In the period of fragmentation the Halych and Volhynian lands grew strong: they had fertile soil, salt, trade routes and many towns. Halych boyars had great influence and often opposed the princes. In 1199, after the line of Halych princes ended, Roman Mstyslavych of Volhynia took Halych and united the two lands. Kyiv was losing its former weight, and princes of different lands fought over it. A strong union in the west could become a new center of Rus statehood.",
+			"rules": "Roman and Danylo tried to build a strong power in the west of Rus. To do so they had to limit the boyars, defend against neighbors, above all Hungary and Poland, and later deal with the Mongols. Roman suppressed boyar resistance and also gained Kyiv; he died in 1205 in a battle against the Poles near Zawichost. His sons Danylo and Vasylko were small children, so boyars, Hungary, Poland and other princes fought over the lands for about thirty years. Danylo relied on townspeople, small landholders and his own army, and reformed the troops by strengthening the foot soldiers.",
+			"method": "In 1223 Danylo fought the Mongols at the Kalka River. In 1238 he finally established himself in Halych, and near Dorohochyn he stopped the advance of German knights. In 1240 the Mongols took Kyiv, and in 1241 they passed through the Halych and Volhynian lands. In 1245 Danylo won the battle of Yaroslav against a rival prince supported by Hungarian and Polish troops and boyars. Soon he travelled to the khan Batu and received the right to rule, recognizing dependence on the Golden Horde. Yarlyk: a khan's charter granting the right to rule. Danylo built fortresses and towns, among them Kholm, his capital; Lviv, named after his son Lev, was first mentioned in 1256. In 1253 he was crowned king of Rus in Dorohochyn; Pope Innocent IV sent the crown. The hoped-for crusade against the Mongols did not happen. In 1259, under pressure from the commander Burundai, Danylo had to order several fortresses to be destroyed. He died in 1264. The events of these lands are described in the Galician-Volhynian Chronicle. Vasylko ruled Volhynia and remained a faithful ally of his brother.",
+			"example": "Separate the two rulers. Roman: union of 1199, struggle with boyars, death in 1205. Danylo: recovery of power, the battle of Yaroslav, the Horde, the coronation of 1253. For each event ask who acted, why and what changed. If a task asks about the meaning of the kingdom, say that it continued the traditions of Rus statehood and was recognized in Europe.",
+			"mistakes": "Task: why did Danylo accept the crown? Step 1: recall his problem, dependence on the Golden Horde. Step 2: recall who could help: the Pope could call the Catholic rulers to a crusade. Step 3: recall the result: the crown raised Danylo's standing, but no real help came. Answer: he hoped to get allies against the Mongols and to strengthen his authority. Try it: which event was earlier, the battle of Yaroslav or the coronation? (Answer: the battle of Yaroslav, 1245.)",
+			"practice": "The union of 1199 did not last without a break: after Roman's death the state fell apart and had to be restored. Accepting the crown did not end dependence on the Horde. Students often confuse the two battles: at the Kalka in 1223 the Rus princes and Polovtsians lost to the Mongols, while at Yaroslav in 1245 Danylo won over his rivals. Do not mix up Dorohochyn, the place of the coronation, with Kholm, the capital. Dependence on the Horde also did not mean the end of the state: it kept its own dynasty, army and foreign policy, although with limits.",
+			"related": "Fragmentation of Rus and Volodymyr Monomakh (#25); Lands under Lithuania and other states; Crimean Khanate (#40); Yaroslav the Wise (#21)"
+		},
+		"ua": {
+			"idea": "За роздробленості Галицька та Волинська землі зміцніли: вони мали родючі ґрунти, сіль, торгові шляхи й багато міст. Галицькі бояри мали великий вплив і часто виступали проти князів. У 1199 році, коли урвався рід галицьких князів, волинський князь Роман Мстиславич зайняв Галич і об’єднав обидві землі. Київ утрачав колишню вагу, і за нього боролися князі різних земель. Міцне об’єднання на заході могло стати новим центром руської державності.",
+			"rules": "Роман і Данило прагнули створити сильну державу на заході Русі. Для цього треба було обмежити бояр, захиститися від сусідів, насамперед Угорщини й Польщі, а згодом дати раду з монголами. Роман придушив боярську опозицію й здобув також Київ; 1205 року він загинув у битві з поляками під Завихостом. Його сини Данило і Василько були малими дітьми, тож близько тридцяти років за землі боролися бояри, Угорщина, Польща та інші князі. Данило спирався на міщан, дрібніших землевласників і власне військо, а також реформував його, посиливши піхоту.",
+			"method": "У 1223 році Данило бився з монголами на річці Калці. У 1238 році він остаточно утвердився в Галичі, а біля Дорогочина зупинив наступ німецьких лицарів. 1240 року монголи взяли Київ, а 1241 року пройшли Галицькою та Волинською землями. 1245 року Данило переміг у битві під Ярославом суперника, якого підтримували угорські й польські війська та бояри. Невдовзі він поїхав до хана Батия й дістав право на княжіння, визнавши залежність від Золотої Орди. Ярлик: ханська грамота на право правити. Данило будував фортеці й міста, зокрема столицю Холм; Львів, названий на честь сина Лева, вперше згадано 1256 року. 1253 року в Дорогочині Данила коронували королем Русі; корону прислав Папа Інокентій IV. Очікуваний хрестовий похід проти монголів не відбувся. 1259 року під тиском полководця Бурундая Данило мусив наказати зруйнувати кілька укріплень. Він помер 1264 року. Про події в цих землях розповідає Галицько-Волинський літопис. Василько правив на Волині й залишався вірним союзником брата.",
+			"example": "Розмежуйте двох правителів. Роман: об’єднання 1199 року, боротьба з боярами, загибель 1205 року. Данило: відновлення влади, битва під Ярославом, відносини з Ордою, коронація 1253 року. Щодо кожної події запитайте, хто діяв, чому та що змінилося. Якщо запитують про значення королівства, скажіть, що воно продовжило традиції руської державності та здобуло визнання в Європі.",
+			"mistakes": "Завдання: чому Данило прийняв корону? Крок 1: згадайте його проблему, залежність від Золотої Орди. Крок 2: згадайте, хто міг допомогти: Папа міг закликати католицьких правителів до хрестового походу. Крок 3: згадайте наслідок: корона піднесла авторитет Данила, але реальна допомога не надійшла. Відповідь: він сподівався здобути союзників проти монголів і зміцнити свою владу. Спробуйте самі: що було раніше, битва під Ярославом чи коронація? (Відповідь: битва під Ярославом, 1245 рік.)",
+			"practice": "Об’єднання 1199 року не було безперервним: після смерті Романа держава розпалася, і її довелося відновлювати. Коронація не припинила залежності від Орди. Учні часто плутають дві битви: на Калці 1223 року руські князі й половці зазнали поразки від монголів, а під Ярославом 1245 року Данило переміг своїх суперників. Не плутайте Дорогочин, місце коронації, з Холмом, столицею. Залежність від Орди також не означала кінця держави: вона зберегла власну династію, військо та зовнішню політику, хоч і з обмеженнями.",
+			"related": "Роздробленість Русі-України та Володимир Мономах (#25); Українські землі у складі Литви та інших держав. Кримське ханство (#40); Ярослав Мудрий (#21)"
+		}
+	}
+}

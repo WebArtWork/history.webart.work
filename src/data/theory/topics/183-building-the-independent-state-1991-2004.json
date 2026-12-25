@@ -1,0 +1,52 @@
+{
+	"n": 183,
+	"slug": "183-building-the-independent-state-1991-2004",
+	"title": {
+		"en": "Building the independent state, 1991–2004",
+		"ua": "Розбудова незалежної держави, 1991–2004 рр."
+	},
+	"short": {
+		"en": "After 1991 Ukraine had to build the institutions of its own state and move to a market economy. Leonid Kravchuk was President in 1991–1994, and Leonid Kuchma was elected in 1994 and again in 1999. The years brought a deep economic crisis, and then growth. In 1996 the Constitution was adopted and the hryvnia was introduced. In 2004 mass protests against election fraud, the Orange Revolution, led to a repeat of the second round, which Viktor Yushchenko won.",
+		"ua": "Після 1991 року Україна мала створити інститути власної держави та перейти до ринкової економіки. Леонід Кравчук був Президентом у 1991–1994 роках, а Леоніда Кучму обрано 1994 року і вдруге 1999 року. Ці роки принесли глибоку економічну кризу, а потім зростання. 1996 року ухвалено Конституцію та запроваджено гривню. 2004 року масові протести проти фальсифікацій на виборах, Помаранчева революція, домоглися повторного другого туру, у якому переміг Віктор Ющенко."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In December 1991 Ukraine confirmed independence, but it inherited a planned economy closely tied to other Soviet republics, a large army and nuclear weapons on its territory. The state needed its own money, army, borders, laws and recognition in the world. Many officials of the former Soviet system kept their posts, so reforms went slowly and unevenly. Production links broke, many enterprises stopped, and people waited for their wages for months.",
+			"rules": "Three tasks went on at the same time: building the state, moving to a market and finding a place in the world. Power was divided between the President, the Verkhovna Rada and the government, and they often argued about their powers. Privatization, that is the passing of state property into private hands, created private business, but also oligarchs: a few very rich people with great political influence. Society’s demand for honest government and free speech grew and showed itself clearly in 2004, when citizens defended their choice at the elections.",
+			"method": "In 1992 the karbovanets coupon replaced the Soviet ruble. Inflation reached huge values in 1993. In 1994 Ukraine signed the Budapest Memorandum: it gave up nuclear weapons, and the USA, Britain and Russia promised to respect its borders. In 1995 it joined the Council of Europe. On 28 June 1996 the Verkhovna Rada adopted the Constitution after a session that lasted all night. In September 1996 the hryvnia was introduced: 100,000 karbovantsi equaled 1 hryvnia. In 1997 Ukraine signed a treaty of friendship with Russia and the Charter on a Distinctive Partnership with NATO. In 1999 Kuchma was elected for a second term. In 2000 the journalist Heorhii Gongadze disappeared and was later found murdered; this caused the protest campaign “Ukraine without Kuchma”. From 2000 the economy began to grow. In November 2004 the Orange Revolution began; on 3 December the Supreme Court ordered a repeat of the second round, and on 26 December Yushchenko defeated Viktor Yanukovych.",
+			"example": "Sort facts by presidency and by sphere. Kravchuk: first steps of statehood, coupons, hyperinflation. Kuchma: the Constitution, the hryvnia, the treaty with Russia, the Gongadze case, the growth after 2000. In a date task use anchors: 1992 coupon, 1994 Budapest, 1996 Constitution and hryvnia, 2004 Orange Revolution.",
+			"mistakes": "Task: which of these events happened in 1996: the Budapest Memorandum, the adoption of the Constitution, the joining of the Council of Europe, the Charter with NATO? Solution: the Memorandum is 1994, the Council of Europe 1995, the Charter 1997. The Constitution was adopted on 28 June 1996; it is celebrated as Constitution Day. Answer: the Constitution. Try it: which currency reform took place in the same year? (Answer: the introduction of the hryvnia.)",
+			"practice": "The 1990s should not be shown only as decline or only as success: the economy fell, but the state kept peace at home and built its institutions. Common mistakes: confusing the coupon of 1992 with the hryvnia of 1996; saying that Kuchma was the first President; thinking that in 2004 the whole election was held again, while only the second round was repeated.",
+			"related": "Restoring independence, 1985–1991 (#177); Revolution of Dignity and the start of Russian aggression (#192); Ivan Mazepa and Pylyp Orlyk's Constitution (#76)"
+		},
+		"ua": {
+			"idea": "У грудні 1991 року Україна підтвердила незалежність, але дістала в спадок планову економіку, тісно пов’язану з іншими радянськими республіками, велику армію та ядерну зброю на своїй території. Держава потребувала власних грошей, війська, кордонів, законів і міжнародного визнання. Багато посадовців колишньої радянської системи зберегли посади, тому реформи йшли повільно й нерівно. Виробничі зв’язки розпалися, багато підприємств зупинилися, а люди місяцями чекали на зарплату.",
+			"rules": "Одночасно розв’язували три завдання: розбудову держави, перехід до ринку та пошук місця у світі. Владу поділяли Президент, Верховна Рада й уряд, і вони часто сперечалися про повноваження. Приватизація, тобто передання державного майна в приватні руки, створила приватний бізнес, але й олігархів: кількох дуже багатих людей із великим впливом на політику. Зростав суспільний запит на чесну владу та свободу слова, який яскраво проявився 2004 року, коли громадяни захистили свій вибір на виборах.",
+			"method": "1992 року радянський рубль замінили купоно-карбованцем. 1993 року інфляція сягнула величезних масштабів. 1994 року Україна підписала Будапештський меморандум: вона відмовилася від ядерної зброї, а США, Велика Британія та Росія пообіцяли поважати її кордони. 1995 року вона вступила до Ради Європи. 28 червня 1996 року Верховна Рада після засідання, що тривало всю ніч, ухвалила Конституцію України. У вересні 1996 року запроваджено гривню: 100 000 карбованців дорівнювали 1 гривні. 1997 року підписано договір про дружбу з Росією та Хартію про особливе партнерство з НАТО. 1999 року Кучму обрано на другий термін. 2000 року зник, а згодом був знайдений убитим журналіст Георгій Гонгадзе; це викликало акцію «Україна без Кучми». З 2000 року економіка почала зростати. У листопаді 2004 року почалася Помаранчева революція; 3 грудня Верховний Суд призначив повторний другий тур, а 26 грудня Ющенко переміг Віктора Януковича.",
+			"example": "Розподіляйте факти за президентствами та сферами. Кравчук: перші кроки державності, купони, гіперінфляція. Кучма: Конституція, гривня, договір з Росією, справа Гонгадзе, зростання після 2000 року. У завданнях на дати спирайтеся на опорні роки: 1992 купон, 1994 Будапешт, 1996 Конституція та гривня, 2004 Помаранчева революція.",
+			"mistakes": "Завдання: яка з подій сталася 1996 року: Будапештський меморандум, ухвалення Конституції, вступ до Ради Європи, Хартія з НАТО? Розв’язання: меморандум підписано 1994 року, до Ради Європи вступили 1995 року, Хартію підписано 1997 року. Конституцію ухвалено 28 червня 1996 року, цей день відзначають як День Конституції. Відповідь: ухвалення Конституції. Спробуйте самі: яка грошова реформа відбулася того самого року? (Відповідь: запровадження гривні.)",
+			"practice": "1990-ті роки не варто подавати лише як занепад чи лише як успіх: економіка падала, але держава зберегла внутрішній мир і створила свої інститути. Типові помилки: плутати купон 1992 року з гривнею 1996 року; вважати Кучму першим Президентом; думати, що 2004 року переголосували всі вибори, хоча повторювали лише другий тур.",
+			"related": "Відновлення незалежності України, 1985–1991 рр. (#177); Революція Гідності та початок російської агресії, 2013–2015 рр. (#192); Іван Мазепа та Конституція Пилипа Орлика (#76)"
+		}
+	}
+}

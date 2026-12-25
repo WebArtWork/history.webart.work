@@ -1,0 +1,52 @@
+{
+	"n": 153,
+	"slug": "153-occupation-resistance-and-liberation-1941-1945",
+	"title": {
+		"en": "Occupation, resistance and liberation, 1941–1945",
+		"ua": "Україна під нацистською окупацією та визволення, 1941–1945 рр."
+	},
+	"short": {
+		"en": "On June 22, 1941, Germany attacked the USSR, and by the summer of 1942 all of Ukraine was occupied. The Nazis set up a \"new order\": terror, plunder, forced labor and the Holocaust. For example, at Babyn Yar in Kyiv more than 33,000 Jews were shot in two days in September 1941. People resisted as soldiers, Soviet partisans, members of the underground and of the Ukrainian Insurgent Army (UPA). By the end of October 1944 the Nazi troops had been driven out.",
+		"ua": "22 червня 1941 року Німеччина напала на СРСР, і до літа 1942 року всю Україну окупували. Нацисти встановили «новий порядок»: терор, грабунок, примусову працю та Голокост. Наприклад, у Бабиному Яру в Києві за два дні вересня 1941 року розстріляли понад 33 тисячі євреїв. Люди чинили опір: у лавах армії, радянських партизанів, підпілля та Української повстанської армії (УПА). До кінця жовтня 1944 року нацистські війська вигнали."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Germany planned to turn Ukraine into a source of food, raw materials and workers, and to make room for German colonists. Its attack on June 22, 1941, broke the pact of 1939. In the first months the Red Army suffered heavy defeats. Kyiv was held until September 1941, Odesa defended itself until October, and Sevastopol until the summer of 1942. The last town of Ukraine was occupied in July 1942.",
+			"rules": "The occupiers divided the land. The Reichskommissariat Ukraine, with its center in Rivne, was headed by Erich Koch; Galicia was added to the General Government; Romania ruled Transnistria with its center in Odesa; the east remained under military rule. The \"new order\" rested on fear. The Holocaust, the planned extermination of Jews, was carried out, and Roma were also destroyed. Occupation caused resistance: people did not accept terror and plunder.",
+			"method": "Ostarbeiters: people taken to forced labor in Germany, over 2 million from Ukraine. Holocaust: in Ukraine about 1.5 million Jews were killed, by estimates. Babyn Yar: September 29–30, 1941. Righteous Among the Nations: people who saved Jews; more than 2,500 are from Ukraine. June 30, 1941: the OUN led by Stepan Bandera proclaimed the restoration of the Ukrainian State in Lviv; the Germans arrested its leaders. UPA: formed in 1942, later headed by Roman Shukhevych, fought the Nazis, Soviet partisans and Polish units. In 1943 the Volyn tragedy took place: mass killings of Polish civilians, in which UPA units took part, and retaliation against Ukrainians; tens of thousands of Poles and thousands of Ukrainians died; historians judge its causes differently. Soviet partisans: Sydir Kovpak led large raids. Liberation: first settlements in December 1942; Kharkiv finally on August 23, 1943; Kyiv on November 6, 1943; Lviv in July 1944. The Battle of the Dnipro went on in the autumn of 1943, and the Korsun-Shevchenkivskyi operation followed in early 1944. Day of liberation of Ukraine: October 28. In May 1944 the Soviet authorities deported the Crimean Tatars.",
+			"example": "Sort facts into three blocks: occupation (orders, the Holocaust, Ostarbeiters), resistance (Soviet partisans, underground, UPA) and liberation (dates and operations). For a chronology task, remember: Kyiv falls in 1941, the turning point comes in 1943, the west is freed in 1944. When a map shows the zones, find Rivne, Lviv and Odesa.",
+			"mistakes": "Put in order: A) liberation of Kyiv; B) the Babyn Yar shootings; C) liberation of Lviv; D) German attack on the USSR. Step 1: the war began on June 22, 1941: D. Step 2: Babyn Yar was in September 1941: B. Step 3: Kyiv was freed in November 1943: A. Step 4: Lviv was freed in July 1944: C. Answer: D, B, A, C. Try it: which city was the center of the Reichskommissariat Ukraine? (Answer: Rivne.)",
+			"practice": "Ukraine’s total losses in the war are estimated at about 8–10 million people, civilians and soldiers. Liberation from the Nazis did not bring freedom: Stalinist repression returned. Common mistakes: naming Kyiv as the center of the Reichskommissariat; thinking that only Soviet forces resisted; confusing the liberation of Kyiv in 1943 with the end of the war in 1945.",
+			"related": "Ukraine at the start of the Second World War (#149); The Great Terror and the Executed Renaissance (#144)"
+		},
+		"ua": {
+			"idea": "Німеччина планувала перетворити Україну на джерело продовольства, сировини й робочої сили та звільнити місце для німецьких колоністів. Напавши 22 червня 1941 року, вона порушила пакт 1939 року. У перші місяці Червона армія зазнала тяжких поразок. Київ утримували до вересня 1941 року, Одеса оборонялася до жовтня, а Севастополь до літа 1942 року. Останнє місто України окупували в липні 1942 року.",
+			"rules": "Окупанти поділили землі. Рейхскомісаріат «Україна» з центром у Рівному очолив Еріх Кох; Галичину приєднали до Генерал-губернаторства; Румунія правила Трансністрією з центром в Одесі; схід залишився під військовим управлінням. «Новий порядок» тримався на страху. Здійснювали Голокост, тобто сплановане винищення євреїв, нищили також ромів. Окупація породила опір: люди не мирилися з терором і грабунком.",
+			"method": "Остарбайтери: люди, вивезені на примусові роботи до Німеччини, з України понад 2 мільйони. Голокост: в Україні, за оцінками, загинуло близько 1,5 мільйона євреїв. Бабин Яр: 29–30 вересня 1941 року. Праведники народів світу: люди, які рятували євреїв; понад 2500 з них з України. 30 червня 1941 року ОУН на чолі зі Степаном Бандерою проголосила у Львові відновлення Української Держави; німці заарештували її провідників. УПА: постала 1942 року, згодом її очолив Роман Шухевич; воювала з нацистами, радянськими партизанами та польськими загонами. 1943 року сталася Волинська трагедія: масові вбивства мирних поляків, у яких брали участь загони УПА, та акції у відповідь проти українців; загинули десятки тисяч поляків і тисячі українців; історики по-різному оцінюють її причини. Радянські партизани: Сидір Ковпак очолював великі рейди. Визволення: перші населені пункти в грудні 1942 року; Харків остаточно 23 серпня 1943 року; Київ 6 листопада 1943 року; Львів у липні 1944 року. Восени 1943 року тривала битва за Дніпро, а на початку 1944 року відбулася Корсунь-Шевченківська операція. День визволення України: 28 жовтня. У травні 1944 року радянська влада депортувала кримських татар.",
+			"example": "Розподіліть факти на три блоки: окупація (порядки, Голокост, остарбайтери), опір (радянські партизани, підпілля, УПА) і визволення (дати та операції). Для завдань на хронологію пам’ятайте: Київ захопили 1941 року, перелом настав 1943-го, захід звільнили 1944-го. На карті зон окупації шукайте Рівне, Львів і Одесу.",
+			"mistakes": "Розташуйте за порядком: А) визволення Києва; Б) розстріли в Бабиному Яру; В) визволення Львова; Г) напад Німеччини на СРСР. Крок 1: війна почалася 22 червня 1941 року: Г. Крок 2: Бабин Яр був у вересні 1941 року: Б. Крок 3: Київ визволили в листопаді 1943 року: А. Крок 4: Львів визволили в липні 1944 року: В. Відповідь: Г, Б, А, В. Спробуйте самі: яке місто було центром Рейхскомісаріату «Україна»? (Відповідь: Рівне.)",
+			"practice": "Загальні втрати України у війні оцінюють приблизно у 8–10 мільйонів людей, мирних жителів і військових. Визволення від нацистів не принесло свободи: повернулися сталінські репресії. Типові помилки: називати центром рейхскомісаріату Київ; вважати, що опір чинили лише радянські сили; плутати визволення Києва 1943 року із завершенням війни 1945 року.",
+			"related": "Україна на початку Другої світової війни, 1939–1941 рр. (#149); Великий терор і Розстріляне відродження (#144)"
+		}
+	}
+}

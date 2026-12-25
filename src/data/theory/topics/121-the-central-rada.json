@@ -1,0 +1,52 @@
+{
+	"n": 121,
+	"slug": "121-the-central-rada",
+	"title": {
+		"en": "The Central Rada",
+		"ua": "Українська Центральна Рада"
+	},
+	"short": {
+		"en": "The Central Rada arose in Kyiv in March 1917, after the fall of the tsar, and was headed by Mykhailo Hrushevsky. It grew from a center of the national movement into the parliament of Ukraine. In four documents called universals it moved from autonomy to full independence of the Ukrainian People's Republic (UNR), proclaimed in January 1918. A war with Bolshevik Russia forced it to seek help, and in April 1918 it lost power.",
+		"ua": "Центральна Рада виникла в Києві в березні 1917 року після повалення царя, а очолив її Михайло Грушевський. З осередку національного руху вона виросла в парламент України. Чотирма документами, універсалами, вона пройшла шлях від автономії до повної незалежності Української Народної Республіки (УНР), проголошеної в січні 1918 року. Війна з більшовицькою Росією змусила її шукати допомоги, а в квітні 1918 року вона втратила владу."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The February Revolution of 1917 ended the monarchy, and power in Petrograd passed to the Provisional Government. Ukrainians got a chance to organize. Parties, soldiers, peasants and workers gathered around the Central Rada, founded on March 4 (17). The main question was what place Ukraine should have: autonomy in Russia or an independent state. In April 1917 the All-Ukrainian National Congress renewed the membership of the Rada and elected Hrushevsky its head again. So the Rada became a representative body trusted by different groups of society.",
+			"rules": "The Rada moved step by step, answering events. It first sought autonomy in a democratic federal Russia. After the Bolsheviks seized power in Petrograd, it proclaimed the UNR, still in a federal tie with Russia. When the Bolsheviks started a war, it declared full independence. Between the sessions of the Rada its standing body, the Little Rada, did the work. Slow reforms and the hope to reach an agreement with Petrograd gradually reduced support for the Rada among peasants and soldiers.",
+			"method": "A universal is a solemn state document. I Universal (June 10 (23), 1917): autonomy of Ukraine. A government, the General Secretariat, headed by Volodymyr Vynnychenko, was then formed. II Universal (July 3 (16), 1917): an agreement with the Provisional Government; autonomy was put off until the All-Russian Constituent Assembly. III Universal (November 7 (20), 1917): proclamation of the UNR, abolition of landlord ownership of land, an 8-hour working day, abolition of the death penalty. IV Universal (dated January 9 (22), 1918): full independence of the UNR. January 29, 1918: the battle of Kruty, where a few hundred young cadets, students and schoolboys held back a much larger Bolshevik force. February 9, 1918: the Treaty of Brest with Germany and its allies, who recognized the UNR; in return Ukraine had to supply food. April 29, 1918: the Rada adopted the Constitution of the UNR, and on the same day Pavlo Skoropadsky came to power in a coup. In December 1917 the Bolsheviks sent the Rada an ultimatum and proclaimed Soviet power in Kharkiv. In January 1918 an uprising broke out at the Arsenal plant in Kyiv; the Rada put it down, but in early February the Bolsheviks captured the city. In early March the Rada returned with the help of German and Austro-Hungarian troops. In 1918 the trident became the coat of arms of the UNR, and its flag was blue and yellow.",
+			"example": "Remember the universals in order with their keywords: I autonomy, II agreement, III UNR, IV independence. For questions about Brest, name the sides, the date, what Ukraine gained and what it promised. When you explain the defeat, join outer causes (the Bolshevik offensive, the presence of foreign troops) with inner ones (a weak army, quarrels between parties, discontent among peasants).",
+			"mistakes": "Which universal proclaimed the UNR: (A) I, (B) II, (C) III, (D) IV? Solution: I declared autonomy, II was the agreement, III proclaimed the republic, IV made it fully independent. Answer: C. Try it: who headed the General Secretariat? (Answer: Volodymyr Vynnychenko.)",
+			"practice": "The III Universal proclaimed the UNR, but only the IV one declared its independence. Do not confuse the Central Rada with the General Secretariat: the Rada passed laws, the Secretariat was its government. Brest was signed with Germany, Austria-Hungary, Bulgaria and the Ottoman Empire, not with Soviet Russia. Among weaknesses of the Rada historians often name a weak army and the slow land reform. Soviet Russia signed a separate peace with Germany and its allies on March 3, 1918, and undertook to recognize their treaty with Ukraine, but later it waged war against Ukraine again.",
+			"related": "Hetmanate, Directory and the Act of Union (#127); The hromada movement and imperial bans (#103); Restoring independence, 1985–1991 (#177)"
+		},
+		"ua": {
+			"idea": "Лютнева революція 1917 року повалила монархію, а влада в Петрограді перейшла до Тимчасового уряду. Українці отримали нагоду організуватися. Партії, солдати, селяни та робітники гуртувалися навколо Центральної Ради, заснованої 4 (17) березня. Головним було питання, яке місце має посісти Україна: автономія в Росії чи незалежна держава. У квітні 1917 року Всеукраїнський національний конгрес оновив склад Ради та знову обрав Грушевського її головою. Так Рада стала представницьким органом, якому довіряли різні верстви.",
+			"rules": "Рада рухалася крок за кроком, відповідаючи на події. Спершу вона домагалася автономії в демократичній федеративній Росії. Після захоплення влади більшовиками в Петрограді проголосила УНР, ще у федеративному зв’язку з Росією. Коли більшовики почали війну, вона оголосила повну незалежність. Між сесіями Ради працював її постійний орган, Мала Рада. Зволікання з реформами та надія домовитися з Петроградом поступово зменшували підтримку Ради серед селян і солдатів.",
+			"method": "Універсал: урочистий державний документ. I Універсал (10 (23) червня 1917 року): автономія України. Згодом створили уряд, Генеральний Секретаріат, який очолив Володимир Винниченко. II Універсал (3 (16) липня 1917 року): угода з Тимчасовим урядом; автономію відклали до Всеросійських Установчих зборів. III Універсал (7 (20) листопада 1917 року): проголошення УНР, скасування поміщицької власності на землю, 8-годинний робочий день, скасування смертної кари. IV Універсал (датований 9 (22) січня 1918 року): повна незалежність УНР. 29 січня 1918 року: бій під Крутами, де кілька сотень юнкерів, студентів і гімназистів стримували значно більші сили більшовиків. 9 лютого 1918 року: Берестейський мир із Німеччиною та її союзниками, які визнали УНР; натомість Україна мала постачати продовольство. 29 квітня 1918 року: Рада ухвалила Конституцію УНР, і того ж дня внаслідок перевороту владу здобув Павло Скоропадський. У грудні 1917 року більшовики висунули Раді ультиматум, а в Харкові проголосили радянську владу. У січні 1918 року в Києві відбулося повстання на заводі «Арсенал», яке Рада придушила, але на початку лютого більшовики захопили місто. На початку березня Рада повернулася за допомогою німецьких та австро-угорських військ. 1918 року гербом УНР став тризуб, а прапор був синьо-жовтим.",
+			"example": "Запам’ятайте універсали за порядком із ключовими словами: I автономія, II угода, III УНР, IV незалежність. У завданнях про Берестя називайте сторони, дату, що здобула Україна та що пообіцяла. Пояснюючи причини поразки, поєднайте зовнішні (наступ більшовиків, присутність іноземних військ) та внутрішні (слабке військо, суперечки партій, невдоволення селян).",
+			"mistakes": "Який універсал проголосив УНР: (А) I, (Б) II, (В) III, (Г) IV? Розв’язання: I оголосив автономію, II був угодою, III проголосив республіку, IV зробив її повністю незалежною. Відповідь: В. Спробуйте самі: хто очолив Генеральний Секретаріат? (Відповідь: Володимир Винниченко.)",
+			"practice": "III Універсал проголосив УНР, але незалежність оголосив лише IV. Не плутайте Центральну Раду з Генеральним Секретаріатом: Рада ухвалювала закони, а Секретаріат був її урядом. Берестейський мир уклали з Німеччиною, Австро-Угорщиною, Болгарією та Османською імперією, а не з радянською Росією. Серед слабкостей Ради історики часто називають слабке військо та повільну земельну реформу. Радянська Росія підписала окремий мир із Німеччиною та її союзниками 3 березня 1918 року й зобов’язалася визнати договір України з ними, але згодом війну проти України вела знову.",
+			"related": "Гетьманат, Директорія та Акт Злуки (#127); Громадівський рух і політика Російської імперії (#103); Відновлення незалежності України, 1985–1991 рр. (#177)"
+		}
+	}
+}

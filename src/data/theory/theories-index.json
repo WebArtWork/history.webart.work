@@ -1,0 +1,242 @@
+[
+	{
+		"n": 4,
+		"slug": "004-trypillia-culture",
+		"title": {
+			"en": "Trypillia culture",
+			"ua": "Трипільська культура"
+		}
+	},
+	{
+		"n": 6,
+		"slug": "006-cimmerians-scythians-and-sarmatians",
+		"title": {
+			"en": "Cimmerians, Scythians and Sarmatians",
+			"ua": "Кіммерійці, скіфи та сармати"
+		}
+	},
+	{
+		"n": 8,
+		"slug": "008-greek-city-states-of-the-northern-black-sea",
+		"title": {
+			"en": "Greek city-states of the northern Black Sea",
+			"ua": "Античні міста-держави Північного Причорномор’я та Криму"
+		}
+	},
+	{
+		"n": 15,
+		"slug": "015-the-first-princes-of-kyiv",
+		"title": {
+			"en": "The first princes of Kyiv",
+			"ua": "Перші київські князі"
+		}
+	},
+	{
+		"n": 19,
+		"slug": "019-volodymyr-the-great-and-christianisation",
+		"title": {
+			"en": "Volodymyr the Great and Christianisation",
+			"ua": "Володимир Великий і запровадження християнства"
+		}
+	},
+	{
+		"n": 21,
+		"slug": "021-yaroslav-the-wise",
+		"title": {
+			"en": "Yaroslav the Wise",
+			"ua": "Ярослав Мудрий"
+		}
+	},
+	{
+		"n": 25,
+		"slug": "025-fragmentation-of-rus-and-volodymyr-monomakh",
+		"title": {
+			"en": "Fragmentation of Rus and Volodymyr Monomakh",
+			"ua": "Роздробленість Русі-України та Володимир Мономах"
+		}
+	},
+	{
+		"n": 32,
+		"slug": "032-kingdom-of-rus-roman-and-danylo",
+		"title": {
+			"en": "Kingdom of Rus: Roman and Danylo",
+			"ua": "Королівство Руське: Роман Мстиславич і Данило Романович"
+		}
+	},
+	{
+		"n": 40,
+		"slug": "040-lands-under-lithuania-and-other-states-crimean-khanate",
+		"title": {
+			"en": "Lands under Lithuania and other states; Crimean Khanate",
+			"ua": "Українські землі у складі Литви та інших держав. Кримське ханство"
+		}
+	},
+	{
+		"n": 49,
+		"slug": "049-unions-of-lublin-and-brest",
+		"title": {
+			"en": "Unions of Lublin and Brest",
+			"ua": "Люблінська та Берестейська унії"
+		}
+	},
+	{
+		"n": 53,
+		"slug": "053-the-cossacks-the-sich-and-sahaidachny",
+		"title": {
+			"en": "The Cossacks, the Sich and Sahaidachny",
+			"ua": "Козацтво та Запорозька Січ. Петро Сагайдачний"
+		}
+	},
+	{
+		"n": 62,
+		"slug": "062-the-liberation-war-1648-1653",
+		"title": {
+			"en": "The liberation war, 1648–1653",
+			"ua": "Початок Національно-визвольної війни, 1648–1653 рр."
+		}
+	},
+	{
+		"n": 66,
+		"slug": "066-pereiaslav-council-and-the-cossack-state",
+		"title": {
+			"en": "Pereiaslav Council and the Cossack state",
+			"ua": "Переяславська рада та козацька держава Богдана Хмельницького"
+		}
+	},
+	{
+		"n": 70,
+		"slug": "070-the-ruin",
+		"title": {
+			"en": "The Ruin",
+			"ua": "Руїна"
+		}
+	},
+	{
+		"n": 76,
+		"slug": "076-ivan-mazepa-and-pylyp-orlyks-constitution",
+		"title": {
+			"en": "Ivan Mazepa and Pylyp Orlyk's Constitution",
+			"ua": "Іван Мазепа та Конституція Пилипа Орлика"
+		}
+	},
+	{
+		"n": 85,
+		"slug": "085-the-end-of-the-hetmanate-and-the-sich",
+		"title": {
+			"en": "The end of the Hetmanate and the Sich",
+			"ua": "Ліквідація Гетьманщини та Запорозької Січі"
+		}
+	},
+	{
+		"n": 93,
+		"slug": "093-shevchenko-and-the-cyril-and-methodius-brotherhood",
+		"title": {
+			"en": "Shevchenko and the Cyril and Methodius Brotherhood",
+			"ua": "Тарас Шевченко та Кирило-Мефодіївське братство"
+		}
+	},
+	{
+		"n": 97,
+		"slug": "097-the-ruthenian-triad-and-the-revolution-of-1848",
+		"title": {
+			"en": "The Ruthenian Triad and the revolution of 1848",
+			"ua": "«Руська трійця» та революція 1848–1849 рр."
+		}
+	},
+	{
+		"n": 103,
+		"slug": "103-the-hromada-movement-and-imperial-bans",
+		"title": {
+			"en": "The hromada movement and imperial bans",
+			"ua": "Громадівський рух і політика Російської імперії"
+		}
+	},
+	{
+		"n": 121,
+		"slug": "121-the-central-rada",
+		"title": {
+			"en": "The Central Rada",
+			"ua": "Українська Центральна Рада"
+		}
+	},
+	{
+		"n": 127,
+		"slug": "127-hetmanate-directory-and-the-act-of-union",
+		"title": {
+			"en": "Hetmanate, Directory and the Act of Union",
+			"ua": "Гетьманат, Директорія та Акт Злуки"
+		}
+	},
+	{
+		"n": 142,
+		"slug": "142-the-holodomor-genocide",
+		"title": {
+			"en": "The Holodomor genocide",
+			"ua": "Голодомор-геноцид 1932–1933 років"
+		}
+	},
+	{
+		"n": 144,
+		"slug": "144-the-great-terror-and-the-executed-renaissance",
+		"title": {
+			"en": "The Great Terror and the Executed Renaissance",
+			"ua": "Великий терор і Розстріляне відродження"
+		}
+	},
+	{
+		"n": 149,
+		"slug": "149-ukraine-at-the-start-of-the-second-world-war",
+		"title": {
+			"en": "Ukraine at the start of the Second World War",
+			"ua": "Україна на початку Другої світової війни, 1939–1941 рр."
+		}
+	},
+	{
+		"n": 153,
+		"slug": "153-occupation-resistance-and-liberation-1941-1945",
+		"title": {
+			"en": "Occupation, resistance and liberation, 1941–1945",
+			"ua": "Україна під нацистською окупацією та визволення, 1941–1945 рр."
+		}
+	},
+	{
+		"n": 173,
+		"slug": "173-the-sixtiers-and-the-dissident-movement",
+		"title": {
+			"en": "The Sixtiers and the dissident movement",
+			"ua": "Шістдесятники та дисидентський рух"
+		}
+	},
+	{
+		"n": 177,
+		"slug": "177-restoring-independence-1985-1991",
+		"title": {
+			"en": "Restoring independence, 1985–1991",
+			"ua": "Відновлення незалежності України, 1985–1991 рр."
+		}
+	},
+	{
+		"n": 183,
+		"slug": "183-building-the-independent-state-1991-2004",
+		"title": {
+			"en": "Building the independent state, 1991–2004",
+			"ua": "Розбудова незалежної держави, 1991–2004 рр."
+		}
+	},
+	{
+		"n": 192,
+		"slug": "192-revolution-of-dignity-and-the-start-of-russian-aggression",
+		"title": {
+			"en": "Revolution of Dignity and the start of Russian aggression",
+			"ua": "Революція Гідності та початок російської агресії, 2013–2015 рр."
+		}
+	},
+	{
+		"n": 196,
+		"slug": "196-the-full-scale-invasion-and-ukraines-resistance-since-2022",
+		"title": {
+			"en": "The full-scale invasion and Ukraine's resistance since 2022",
+			"ua": "Повномасштабне вторгнення Росії та опір України з 2022 року"
+		}
+	}
+]

@@ -1,0 +1,52 @@
+{
+	"n": 21,
+	"slug": "021-yaroslav-the-wise",
+	"title": {
+		"en": "Yaroslav the Wise",
+		"ua": "Ярослав Мудрий"
+	},
+	"short": {
+		"en": "Yaroslav the Wise ruled in Kyiv from 1019 to 1054. He won the struggle for power among the sons of Volodymyr the Great, defeated the Pechenegs, and strengthened the state with laws, building, books and diplomacy. For example, the code of laws known as Ruska Pravda began with his name: it replaced part of the custom of blood feud with rules and fines. His children married into European ruling houses, so he is often called the father-in-law of Europe.",
+		"ua": "Ярослав Мудрий князював у Києві з 1019 до 1054 року. Він переміг у боротьбі за владу між синами Володимира Великого, розгромив печенігів і зміцнив державу законами, будівництвом, книжністю та дипломатією. Наприклад, з його іменем пов’язаний початок «Руської правди»: вона частково замінила кровну помсту правилами та штрафами. Діти Ярослава породичалися з європейськими правителями, тому його часто називають тестем Європи."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "After Volodymyr the Great died in 1015, his sons fought for Kyiv. The chronicle blames Sviatopolk for the deaths of his brothers Borys and Hlib. Yaroslav had ruled Novgorod while his father was still alive and could rely on the townspeople of Novgorod and on hired Varangian warriors. Yaroslav, then prince of Novgorod, defeated Sviatopolk in the battle on the Alta River in 1019 and took Kyiv. His brother Mstyslav of Tmutarakan also claimed power: he won the battle of Lystven in 1024, and in 1026 the brothers divided the lands along the Dnipro. Only after Mstyslav died in 1036 did Yaroslav become the sole ruler of most of Rus.",
+			"rules": "Yaroslav did not rely on war alone. A large state needed security, common rules, a strong church and respect abroad. So he defended the borders, issued laws, built up Kyiv, supported schools and books, and made alliances through marriage. These steps made Rus-Ukraine one of the influential states of Europe. His work continued what Volodymyr had begun: after baptism the state needed educated priests, books and its own centers of learning. Kyiv was to look like a capital equal to the great cities of the Christian world.",
+			"method": "1036: the decisive victory over the Pechenegs near Kyiv. Ruska Pravda: a written code of laws; its oldest part, the Pravda of Yaroslav, limited blood feud to close relatives and allowed a fine instead. St. Sophia Cathedral: the main church of the state; the chronicle reports its founding under 1037, though historians argue about the date. The Golden Gate was the main entrance to Kyiv. A library and a school worked at St. Sophia. 1051: Ilarion became the first metropolitan of local origin, installed by a council of Rus bishops; he wrote the Sermon on Law and Grace. Dynastic marriages: daughter Anna married King Henry I of France, Elizabeth married Harald of Norway, Anastasia married Andrew I of Hungary. Yaroslav himself married Ingigerd, a Swedish princess. Before his death in 1054 he left a testament: the eldest son Iziaslav received Kyiv, and the younger ones were to obey him. Seniority: the order in which the eldest of the family had the first right to the Kyiv throne. Yaroslav was buried in St. Sophia Cathedral, where his sarcophagus is still kept.",
+			"example": "Sort every fact into one of two groups. Domestic policy: laws, St. Sophia, the Golden Gate, schools, the metropolitan. Foreign policy: war with the Pechenegs, campaigns, dynastic marriages. Then name the result of each step: what it gave the ruler and the state. If a question asks why he is called Wise, name the laws, the care for books and education, and skillful diplomacy.",
+			"mistakes": "Task: which event belongs to the foreign policy of Yaroslav: the building of St. Sophia, the Pravda of Yaroslav, the marriage of Anna to the king of France, or the appointment of Ilarion? Step 1: St. Sophia and the laws concern life inside the state. Step 2: the appointment of Ilarion concerns the church of Rus. Step 3: the marriage links Rus with another state. Answer: the marriage of Anna. Try it: was the victory over the Pechenegs part of domestic or foreign policy? (Answer: foreign.)",
+			"practice": "Not every part of Ruska Pravda belongs to Yaroslav: his sons and later princes added to it. His foreign policy was not only peaceful marriages: there were campaigns too, and the campaign against Byzantium in 1043 failed. Students often confuse Yaroslav with Volodymyr the Great: Christianity was adopted as the state religion under Volodymyr. Another mistake is to think that Yaroslav ruled all of Rus alone from 1019.",
+			"related": "Volodymyr the Great and Christianisation (#19); Fragmentation of Rus and Volodymyr Monomakh (#25); The first princes of Kyiv (#15)"
+		},
+		"ua": {
+			"idea": "Після смерті Володимира Великого 1015 року його сини почали боротьбу за Київ. Літопис звинувачує Святополка в загибелі братів Бориса і Гліба. Ярослав князював у Новгороді ще за життя батька й міг спиратися на новгородців та найманих варязьких воїнів. Ярослав, тоді новгородський князь, переміг Святополка в битві на річці Альті 1019 року й посів Київ. На владу претендував і брат Мстислав із Тмутаракані: 1024 року він переміг у битві під Лиственом, а 1026 року брати поділили землі по Дніпру. Лише після смерті Мстислава 1036 року Ярослав став одноосібним правителем більшої частини Русі.",
+			"rules": "Ярослав спирався не лише на силу зброї. Великій державі були потрібні безпека, спільні правила, сильна церква та повага за кордоном. Тому він захищав кордони, видавав закони, розбудовував Київ, підтримував школи й книжність і укладав союзи через шлюби. Це зробило Русь-Україну однією з впливових держав Європи. Його діяльність продовжувала розпочате Володимиром: після хрещення державі потрібні були освічені священники, книги та власні осередки знань. Київ мав виглядати столицею, гідною великих міст християнського світу.",
+			"method": "1036 рік: вирішальна перемога над печенігами під Києвом. «Руська правда»: писаний звід законів; найдавніша його частина, «Правда Ярослава», обмежила кровну помсту колом близьких родичів і дозволила замінити її штрафом. Софійський собор: головний храм держави; літопис повідомляє про його закладення під 1037 роком, хоча історики сперечаються про дату. Золоті ворота були парадним в’їздом до Києва. При Софійському соборі діяли бібліотека та школа. 1051 рік: Іларіон став першим митрополитом місцевого походження, його поставив собор руських єпископів; він є автором «Слова про Закон і Благодать». Династичні шлюби: донька Анна вийшла за короля Франції Генріха I, Єлизавета за Гаральда Норвезького, Анастасія за Андраша I Угорського. Сам Ярослав був одружений зі шведською принцесою Інгігердою. Перед смертю 1054 року він залишив заповіт: найстарший син Ізяслав отримав Київ, а молодші мали його слухатися. Сеньйорат (старшинство): порядок, за яким перше право на київський престол мав найстарший у роді. Поховали Ярослава в Софійському соборі, де й досі зберігається його саркофаг.",
+			"example": "Кожен факт віднесіть до однієї з двох груп. Внутрішня політика: закони, Софійський собор, Золоті ворота, школи, митрополит. Зовнішня політика: боротьба з печенігами, походи, династичні шлюби. Потім назвіть наслідок кожного кроку: що він дав правителю й державі. Якщо запитують, чому його назвали Мудрим, назвіть закони, турботу про книжність і освіту та вмілу дипломатію.",
+			"mistakes": "Завдання: яка подія належить до зовнішньої політики Ярослава: будівництво Софійського собору, укладення «Правди Ярослава», шлюб Анни з королем Франції чи поставлення Іларіона? Крок 1: собор і закони стосуються життя всередині держави. Крок 2: поставлення Іларіона стосується церкви Русі. Крок 3: шлюб пов’язує Русь з іншою державою. Відповідь: шлюб Анни. Спробуйте самі: перемога над печенігами належить до внутрішньої чи зовнішньої політики? (Відповідь: до зовнішньої.)",
+			"practice": "Не вся «Руська правда» належить Ярославу: її доповнювали його сини та пізніші князі. Зовнішня політика не зводилася до мирних шлюбів: були й походи, а похід на Візантію 1043 року виявився невдалим. Учні часто плутають Ярослава з Володимиром Великим: християнство стало державною релігією за Володимира. Інша помилка: вважати, що Ярослав одноосібно правив усією Руссю вже з 1019 року.",
+			"related": "Володимир Великий і запровадження християнства (#19); Роздробленість Русі-України та Володимир Мономах (#25); Перші київські князі (#15)"
+		}
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"n": 142,
+	"slug": "142-the-holodomor-genocide",
+	"title": {
+		"en": "The Holodomor genocide",
+		"ua": "Голодомор-геноцид 1932–1933 років"
+	},
+	"short": {
+		"en": "The Holodomor of 1932–1933 was a man-made famine that the Soviet leadership headed by Stalin organized in Ukraine. The state took away grain and often all other food, punished villages and stopped starving people from leaving in search of bread. For example, a village put on a \"black board\" received no goods and could not trade. Millions of people died. Ukraine recognized the Holodomor as genocide of the Ukrainian people by a law of 2006, and many states support this view.",
+		"ua": "Голодомор 1932–1933 років: штучний голод, який радянське керівництво на чолі зі Сталіним організувало в Україні. Держава забирала зерно, а часто й усі інші харчі, карала села та не випускала голодних людей на пошуки хліба. Наприклад, село, занесене на «чорну дошку», не отримувало товарів і не могло торгувати. Загинули мільйони людей. Україна законом 2006 року визнала Голодомор геноцидом українського народу, і чимало держав поділяють цей погляд."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In 1929 the Soviet leadership began forced total collectivization: peasants had to join collective farms (kolhosps) and hand over land, animals and tools. Better-off farmers, and anyone who resisted, were declared \"kulaks\", stripped of property and often deported. Peasants protested, and in 1930 many uprisings broke out. Kolhosps worked badly, while the state demanded ever more grain, partly to sell abroad and pay for industrialization.",
+			"rules": "Grain procurement plans for Ukraine were unrealistic. When they were not met, the authorities took the grain that peasants needed for food and seed. In late 1932 pressure grew sharply: a commission headed by Vyacheslav Molotov arrived, villages were listed on black boards, and fines in kind took meat, potatoes and other food. In January 1933 peasants of Ukraine and the Kuban were forbidden to leave for other regions. The famine was therefore not caused by a poor harvest alone: it followed from decisions of the government, aimed at Ukrainian peasants and at the national movement.",
+			"method": "Holodomor: mass killing by hunger. Collectivization: forced joining of peasants to kolhosps. Dekulakization: seizing the property of \"kulaks\" and deporting them. Law of August 7, 1932: severe punishment, up to execution, for taking kolhosp property; people called it the law of \"five ears of grain\". Black board: a list of villages and farms that failed the plan; supplies of goods stopped, trade was banned, and searches and arrests followed. Fines in kind: confiscation of food for failing the plan. Death peaked in the spring and early summer of 1933. Demographers’ estimates differ; most often they name about 3.5 to 5 million direct victims in Ukraine. The USSR went on exporting grain, refused foreign aid and denied the famine. Law of Ukraine of November 28, 2006: the Holodomor is genocide of the Ukrainian people. Memorial Day is the fourth Saturday of November.",
+			"example": "In a task, separate cause, course and result. Cause: forced collectivization and excessive grain plans. Course: confiscation of food, black boards, fines in kind, ban on leaving. Result: millions of deaths and the breaking of peasant resistance. If a task shows a document, look for words about plans, fines or boards and name the measure. To explain the term genocide, say that the measures were directed to destroy a national group, in whole or in part.",
+			"mistakes": "A source says: a village that failed the grain plan no longer gets matches, salt or kerosene, and trade there is banned. Which measure is described? Step 1: the punishment concerns a whole village, not one person. Step 2: the key signs are stopping the supply of goods and banning trade. Step 3: these are the signs of the black board. Answer: putting the village on the black board. Try it: how was the punishment called when meat and potatoes were taken for failing the plan? (Answer: a fine in kind.)",
+			"practice": "Hunger in those years also struck other parts of the USSR, for example Kazakhstan and the Volga region, but in Ukraine special repressive measures were added. Figures of victims are estimates, because deaths were often not recorded and the census of 1937 was hidden. Common mistakes: explaining the famine only by drought or bad weather; confusing the Holodomor with the famine of 1921–1923; thinking that the Soviet government openly admitted the famine.",
+			"related": "The Great Terror and the Executed Renaissance (#144); Restoring independence, 1985–1991 (#177)"
+		},
+		"ua": {
+			"idea": "1929 року радянське керівництво почало примусову суцільну колективізацію: селяни мали вступати до колективних господарств (колгоспів) і віддавати землю, худобу та реманент. Заможніших господарів і всіх, хто чинив опір, оголошували «куркулями», позбавляли майна й часто виселяли. Селяни протестували, у 1930 році спалахнуло багато повстань. Колгоспи працювали погано, а держава вимагала дедалі більше зерна, зокрема щоб продавати його за кордон і оплачувати індустріалізацію.",
+			"rules": "Плани хлібозаготівель для України були нереальними. Коли їх не виконували, влада забирала зерно, потрібне селянам для харчування та посіву. Наприкінці 1932 року тиск різко посилився: прибула комісія на чолі з В’ячеславом Молотовим, села заносили на «чорні дошки», а натуральні штрафи позбавляли людей м’яса, картоплі та інших харчів. У січні 1933 року селянам України та Кубані заборонили виїжджати в інші регіони. Отже, голод не пояснюється лише неврожаєм: він став наслідком рішень влади, спрямованих проти українського селянства та національного руху.",
+			"method": "Голодомор: масове вбивство голодом. Колективізація: примусове об’єднання селян у колгоспи. Розкуркулення: відбирання майна в «куркулів» та їх виселення. Постанова від 7 серпня 1932 року: суворе покарання, аж до розстрілу, за привласнення колгоспного майна; у народі її назвали законом «про п’ять колосків». «Чорна дошка»: список сіл і господарств, які не виконали план; туди припиняли постачати товари, забороняли торгівлю, проводили обшуки й арешти. Натуральні штрафи: вилучення харчів за невиконання плану. Найбільше людей гинуло навесні та на початку літа 1933 року. Оцінки демографів різні; найчастіше називають приблизно 3,5–5 мільйонів прямих втрат в Україні. СРСР і далі вивозив зерно за кордон, відмовлявся від іноземної допомоги та заперечував голод. Закон України від 28 листопада 2006 року: Голодомор є геноцидом українського народу. День пам’яті: четверта субота листопада.",
+			"example": "У завданні розділіть причину, перебіг і наслідок. Причина: примусова колективізація та непосильні плани заготівель. Перебіг: вилучення харчів, «чорні дошки», натуральні штрафи, заборона виїзду. Наслідок: мільйони смертей і злам опору селянства. Якщо в завданні є документ, шукайте в ньому слова про плани, штрафи чи дошки й назвіть захід. Пояснюючи термін «геноцид», скажіть, що заходи були спрямовані на знищення, повне або часткове, національної групи.",
+			"mistakes": "У джерелі сказано: село, яке не виконало план хлібозаготівель, більше не отримує сірників, солі й гасу, а торгівлю там заборонено. Про який захід ідеться? Крок 1: покарання стосується цілого села, а не однієї людини. Крок 2: головні ознаки: припинення постачання товарів і заборона торгівлі. Крок 3: це ознаки «чорної дошки». Відповідь: занесення села на «чорну дошку». Спробуйте самі: як називали покарання, коли за невиконання плану забирали м’ясо та картоплю? (Відповідь: натуральний штраф.)",
+			"practice": "Голод тих років уразив і інші частини СРСР, наприклад Казахстан і Поволжя, але в Україні до нього додалися особливі репресивні заходи. Кількість жертв є оцінкою, бо смерті часто не реєстрували, а перепис 1937 року влада приховала. Типові помилки: пояснювати голод лише посухою чи поганою погодою; плутати Голодомор із голодом 1921–1923 років; вважати, що радянська влада відкрито визнавала голод.",
+			"related": "Великий терор і Розстріляне відродження (#144); Відновлення незалежності України, 1985–1991 рр. (#177)"
+		}
+	}
+}

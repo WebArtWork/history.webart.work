@@ -1,0 +1,52 @@
+{
+	"n": 144,
+	"slug": "144-the-great-terror-and-the-executed-renaissance",
+	"title": {
+		"en": "The Great Terror and the Executed Renaissance",
+		"ua": "Великий терор і Розстріляне відродження"
+	},
+	"short": {
+		"en": "In the 1930s the Stalinist regime carried out mass repression: people were arrested on invented charges, sent to camps or shot. The peak, the Great Terror, came in 1937–1938. It struck peasants, workers, officials, soldiers and especially the intelligentsia. The generation of Ukrainian writers and artists of the 1920s and early 1930s that the regime destroyed is called the Executed Renaissance. For example, the theater director Les Kurbas was shot in 1937.",
+		"ua": "У 1930-х роках сталінський режим проводив масові репресії: людей заарештовували за вигаданими звинуваченнями, відправляли до таборів або розстрілювали. Пік, Великий терор, припав на 1937–1938 роки. Він торкнувся селян, робітників, чиновників, військових і особливо інтелігенції. Покоління українських письменників і митців 1920-х та початку 1930-х років, яке режим знищив, називають Розстріляним відродженням. Наприклад, режисера Леся Курбаса розстріляли 1937 року."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In the 1920s the policy of Ukrainization helped Ukrainian literature, theater and painting grow quickly. Writers argued about the path of culture; Mykola Khvylovy called for orientation toward Europe and away from Moscow. At the end of the decade Stalin strengthened his personal power, and the authorities began to see independent thought and national culture as a threat. In 1930 a show trial of the Union for the Liberation of Ukraine (SVU) took place in Kharkiv. In 1933 Khvylovy and Mykola Skrypnyk, who had led education policy, took their own lives.",
+			"rules": "Terror was a way of rule: fear was meant to stop any disagreement. Accusations of \"nationalism\", espionage or plots were invented, and confessions were often forced. After the murder of Sergei Kirov in December 1934 repression grew. In 1937 the NKVD, the security police, received orders with quotas of people to be shot or sent to camps. Many cases were decided by troikas, bodies of three officials, without a real court.",
+			"method": "Repression: punishment by the state, often of the innocent. Show trial: a public trial with a verdict prepared in advance; the SVU case of 1930 had 45 defendants, among them the scholar Serhii Yefremov. Great Terror: 1937–1938, also called \"yezhovshchyna\" after the NKVD head Nikolai Yezhov. Executed Renaissance: the name comes from the title of an anthology by Yurii Lavrinenko published in Paris in 1959. Victims: the writers Mykola Kulish, Valerian Pidmohylny and Mykola Zerov, the director Les Kurbas (shot in 1937 at Sandarmokh in Karelia), the painter Mykhailo Boichuk and the poet Mykhail Semenko. Kurbas founded the Berezil theater, which staged plays by Kulish, among them \"Myna Mazailo\". Pidmohylny wrote the novel \"The City\". Ostap Vyshnia spent about ten years in camps and survived. Slovo House in Kharkiv was a writers’ home where many residents were arrested. Bykivnia near Kyiv is a burial place of victims. Estimates for Ukraine in 1937–1938: well over 200,000 people convicted and more than 100,000 shot.",
+			"example": "In a task, first fix the time: trials at the start of the 1930s, the peak in 1937–1938. Then link each name with a field: theater (Kurbas), drama (Kulish), prose (Pidmohylny), painting (Boichuk). If a source mentions a troika, quotas or a forced confession, name extrajudicial repression. For consequences, say that the elite of the nation was destroyed and people were frightened into silence.",
+			"mistakes": "Which group of names belongs to the Executed Renaissance: A) Kurbas, Kulish, Zerov; B) Shevchenko, Franko, Lesia Ukrainka; C) Stus, Symonenko, Kostenko? Step 1: the Executed Renaissance means people of the 1920s and 1930s. Step 2: group B worked in the nineteenth and early twentieth century. Step 3: group C are the Sixtiers, a later generation. Answer: A. Try it: which of them was a theater director? (Answer: Les Kurbas.)",
+			"practice": "Not all artists of that generation were shot: some went through camps, some fell silent or served the regime, some emigrated. Many banned names and works returned to readers only decades later, and some manuscripts were lost forever. The terror struck not only Ukrainians and not only the intelligentsia: most victims were ordinary people. Common mistakes: confusing the Executed Renaissance with the Sixtiers; thinking repression happened only in 1937; believing that the charges at show trials were proven.",
+			"related": "The Holodomor genocide (#142); The Sixtiers and the dissident movement (#173)"
+		},
+		"ua": {
+			"idea": "У 1920-х роках політика українізації сприяла швидкому розвитку української літератури, театру та малярства. Письменники сперечалися про шляхи культури; Микола Хвильовий закликав орієнтуватися на Європу, а не на Москву. Наприкінці десятиліття Сталін зміцнив особисту владу, і незалежну думку та національну культуру почали вважати загрозою. 1930 року в Харкові відбувся показовий процес «Спілки визволення України» (СВУ). 1933 року Хвильовий і Микола Скрипник, який керував освітньою політикою, вчинили самогубство.",
+			"rules": "Терор був способом правління: страх мав зупинити будь-яку незгоду. Звинувачення в «націоналізмі», шпигунстві чи змовах вигадували, а зізнання часто вибивали силою. Після вбивства Сергія Кірова в грудні 1934 року репресії посилилися. 1937 року НКВС, органи державної безпеки, отримав накази з лімітами людей, яких належало розстріляти чи відправити до таборів. Багато справ вирішували «трійки», органи з трьох посадовців, без справжнього суду.",
+			"method": "Репресії: покарання з боку держави, часто невинних людей. Показовий процес: відкритий суд із наперед підготовленим вироком; у справі СВУ 1930 року було 45 підсудних, серед них учений Сергій Єфремов. Великий терор: 1937–1938 роки, його називають також «єжовщиною» за ім’ям наркома внутрішніх справ Миколи Єжова. Розстріляне відродження: назва походить від заголовка антології Юрія Лавріненка, виданої в Парижі 1959 року. Жертви: письменники Микола Куліш, Валер’ян Підмогильний і Микола Зеров, режисер Лесь Курбас (розстріляний 1937 року в урочищі Сандармох у Карелії), художник Михайло Бойчук і поет Михайль Семенко. Курбас заснував театр «Березіль», де ставили п’єси Куліша, зокрема «Мину Мазайла». Підмогильний є автором роману «Місто». Остап Вишня провів близько десяти років у таборах і вижив. Будинок «Слово» в Харкові був письменницьким домом, багатьох мешканців якого заарештували. Биківня під Києвом є місцем поховання жертв. Оцінки для України за 1937–1938 роки: значно понад 200 тисяч засуджених і понад 100 тисяч розстріляних.",
+			"example": "У завданні спочатку визначте час: показові процеси на початку 1930-х, пік у 1937–1938 роках. Потім пов’яжіть прізвище зі сферою: театр (Курбас), драматургія (Куліш), проза (Підмогильний), малярство (Бойчук). Якщо в джерелі згадано «трійку», ліміти чи вибите зізнання, назвіть позасудові репресії. Описуючи наслідки, скажіть, що знищили еліту нації, а людей залякали й змусили мовчати.",
+			"mistakes": "Яка група прізвищ належить до Розстріляного відродження: А) Курбас, Куліш, Зеров; Б) Шевченко, Франко, Леся Українка; В) Стус, Симоненко, Костенко? Крок 1: Розстріляне відродження: це люди 1920–1930-х років. Крок 2: група Б творила в ХІХ та на початку ХХ століття. Крок 3: група В: шістдесятники, пізніше покоління. Відповідь: А. Спробуйте самі: хто з них був театральним режисером? (Відповідь: Лесь Курбас.)",
+			"practice": "Не всіх митців того покоління розстріляли: дехто пройшов табори, дехто замовк чи служив режиму, дехто емігрував. Багато заборонених імен і творів повернулися до читачів лише через десятиліття, а частину рукописів утрачено назавжди. Терор уразив не лише українців і не лише інтелігенцію: більшість жертв були звичайними людьми. Типові помилки: плутати Розстріляне відродження з шістдесятниками; вважати, що репресії були тільки 1937 року; вірити, що звинувачення на показових процесах були доведені.",
+			"related": "Голодомор-геноцид 1932–1933 років (#142); Шістдесятники та дисидентський рух (#173)"
+		}
+	}
+}
