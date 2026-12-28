@@ -1,0 +1,1 @@
+import{d as M}from"./chunk-Cec8JEM6.js";M(`firebase`,`13.5.1`,`app`);
